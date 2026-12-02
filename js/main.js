@@ -108,6 +108,28 @@
   /* 直線距離 × 1.3 估實際路程，走路每分鐘 80 公尺 */
   function walkMin(d){return Math.max(1,Math.round(d*1.3*1000/80));}
   function swapKey(day,it){return day.d+"|"+it.n;}
+  /* 自己新增、刪除的行程：只記在這台裝置（kansai8-edits），不改 js/data/
+     del：被刪掉的原本行程（日期|名稱）；add：每天自己加的行程 */
+  var EDIT_KEY="kansai8-edits";
+  var edits=store(EDIT_KEY)||{};edits.del=edits.del||{};edits.add=edits.add||{};
+  function saveEdits(){store(EDIT_KEY,edits);}
+  function hm(t){var m=/^(\d{1,2}):(\d{2})$/.exec(t||"");return m?Number(m[1])*60+Number(m[2]):null;}
+  /* 畫面上看到的這一天：拿掉刪除的，自己加的依時間插進去 */
+  function viewDay(i){
+    var day=DAYS[i],items=[],gone=[];
+    day.items.forEach(function(it){(edits.del[swapKey(day,it)]?gone:items).push(it);});
+    (edits.add[day.d]||[]).forEach(function(a){
+      var m=hm(a.t),pos=items.length;
+      if(m!==null){
+        for(var k=0;k<items.length;k++){var mk=hm(items[k].t);if(mk!==null&&mk>m){pos=k;break;}}
+      }
+      /* 沒有比它晚的時間：排在「最後一站」前面 */
+      if(pos===items.length&&items.length&&/^最後一站/.test(items[items.length-1].n))pos=items.length-1;
+      items.splice(pos,0,a);
+    });
+    var v={};for(var key in day)v[key]=day[key];
+    v.items=items;v.gone=gone;return v;
+  }
   /* 這一站的位置；待安排、沒填地點的，用前面最近一站的位置 */
   function anchor(day,j){
     for(var k=j;k>=0;k--){var p=ll(day.items[k].q);if(p)return {ll:p,q:day.items[k].q};if(k===j&&!day.items[j].x)return null;}
@@ -133,7 +155,7 @@
     var core=pk.p.n.replace(/（[^）]*）/g,"").trim(),out=[];
     DAYS.forEach(function(day){
       day.items.forEach(function(it){
-        var k=swapKey(day,it);if(k===skip)return;
+        var k=swapKey(day,it);if(k===skip||edits.del[k])return;
         var when=day.d+(/^\d/.test(it.t)?" "+it.t:"");
         var sw=swaps[k];
         if(sw){if(sw===pk.id)out.push(when+"（你換的）");return;}
@@ -167,8 +189,9 @@
       select(next,true);document.getElementById("tab-"+next).focus();e.preventDefault();
     });
 
+    var editing=false;
     function renderDay(i){
-      var day=DAYS[i];
+      var day=viewDay(i);
       var h='<div class="day-head"><div class="day-icon">'+ICONS[day.icon]+'</div><div>'+
         '<div class="num">Day '+(i+1)+'・'+day.d+'（'+day.w+'）</div><h3>'+esc(day.title)+'</h3></div>'+
         /* 今天會去的地區：一站一站排成路線條 */
@@ -191,7 +214,7 @@
         var go=show.q?'<a class="go-btn" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination='+encodeURIComponent(show.q)+'" target="_blank" rel="noopener">導航</a>':'';
         var altBtn=alt&&(alt.list.length||sw)?'<button type="button" class="alt-btn" aria-expanded="false" data-j="'+j+'">附近可換（'+alt.list.length+'）</button>':'';
         h+='<li class="'+cls+'" style="--i:'+j+'"><span class="tpill'+(it.t?'':' empty')+'">'+esc(it.t)+'</span><div class="card">'+
-          '<div class="row1">'+(it.m?'<span class="must-badge">'+STAR+'必去</span>':'')+'<span class="kind">'+(it.x&&!sw?"待安排":KIND[it.k])+'</span>'+(sw?'<span class="swap-badge">已替換</span>':'')+(it.w&&!sw?'<span class="warn">需確認</span>':'')+'</div>'+
+          '<div class="row1">'+(it.m?'<span class="must-badge">'+STAR+'必去</span>':'')+'<span class="kind">'+(it.x&&!sw?"待安排":KIND[it.k])+'</span>'+(it.u?'<span class="mine-badge">自己加的</span>':'')+(sw?'<span class="swap-badge">已替換</span>':'')+(it.w&&!sw?'<span class="warn">需確認</span>':'')+'</div>'+
           '<div class="ttl">'+esc(show.n)+'</div>'+
           /* 有 b（一句話摘要）的卡片：先顯示摘要和小標籤，完整說明收進「細節」 */
           (show.b!=null?(show.b?'<p class="brief">'+esc(show.b)+'</p>':'')+(show.c?chips(show.c):''):(show.o?'<p class="note clamp">'+esc(show.o)+'</p>':''))+
@@ -199,9 +222,27 @@
           (sw?'<p class="orig">原本：'+esc(it.n)+'<button type="button" class="alt-undo" data-j="'+j+'">換回</button></p>':'')+
           (go||altBtn||(show.b!=null&&show.o)?'<div class="tags">'+(show.b!=null&&show.o?'<button type="button" class="det-btn" aria-expanded="false" aria-controls="det-'+j+'">細節</button>':'')+altBtn+go+'</div>':'')+
           (show.b!=null&&show.o?'<p class="note det" id="det-'+j+'" hidden>'+esc(show.o)+'</p>':'')+
-          (altBtn?'<div class="alts" id="alts-'+j+'" hidden></div>':'')+'</div></li>';
+          (altBtn?'<div class="alts" id="alts-'+j+'" hidden></div>':'')+
+          '<button type="button" class="del-btn" data-j="'+j+'">刪除這站</button></div></li>';
       });
       h+='</ol>';
+      /* 編輯：按了才出現刪除鍵、新增表單、已刪除清單 */
+      var opts=Object.keys(KIND).map(function(k){return '<option value="'+k+'">'+KIND[k]+'</option>';}).join("");
+      h+='<div class="edit-bar"><button type="button" class="edit-toggle" aria-expanded="'+editing+'">'+(editing?"完成編輯":"編輯行程")+'</button>'+
+        (day.gone.length&&!editing?'<span class="edit-hint">已刪除 '+day.gone.length+' 站</span>':'')+'</div>';
+      if(editing){
+        h+='<div class="edit-panel"><form class="add-form"><h4>新增行程</h4>'+
+          '<label><span>時間</span><input name="t" type="time"></label>'+
+          '<label><span>類型</span><select name="k">'+opts+'</select></label>'+
+          '<label><span>名稱</span><input name="n" required maxlength="40" placeholder="例如：吃拉麵"></label>'+
+          '<label><span>備註</span><input name="b" maxlength="60" placeholder="可不填"></label>'+
+          '<label><span>地點</span><input name="q" maxlength="60" placeholder="導航用，可不填"></label>'+
+          '<button type="submit" class="add-btn">加入這天</button></form>'+
+          (day.gone.length?'<div class="gone"><h4>已刪除（'+day.gone.length+'）</h4><ul>'+day.gone.map(function(it){
+            return '<li><span>'+esc((it.t?it.t+"　":"")+it.n)+'</span><button type="button" class="restore-btn" data-key="'+esc(swapKey(day,it))+'">還原</button></li>';
+          }).join("")+'</ul></div>':'')+
+          '<p class="edit-note">新增、刪除只記在這台裝置，換手機或電腦不會同步。</p></div>';
+      }
       return h;
     }
     function select(i,animate){
@@ -255,16 +296,40 @@
       return (rows?'<ul class="alt-list">'+rows+'</ul>':'<p class="alt-d">附近沒有其他備選。</p>')+
         '<p class="alt-foot">距離是從「'+esc(alt.from.q)+'」算的直線估計，實際走法按「路線」看 Google Maps。換過的只記在這支手機。</p>';
     }
-    function curDay(){return DAYS[Number(store("kansai8-day"))||0];}
+    function curDay(){return viewDay(Number(store("kansai8-day"))||0);}
     function setSwap(j,id){
       var day=curDay(),k=swapKey(day,day.items[j]);
       if(id)swaps[k]=id;else delete swaps[k];
       store(SWAP_KEY,swaps);
+      redraw();
+    }
+    function redraw(){
       var y=window.scrollY;dayEl.innerHTML=renderDay(Number(store("kansai8-day"))||0);markNow();addMore();window.scrollTo(0,y);
     }
+    dayEl.addEventListener("submit",function(e){
+      var f=e.target.closest(".add-form");if(!f)return;
+      e.preventDefault();
+      var n=f.n.value.trim();if(!n)return;
+      var t=f.t.value?f.t.value.replace(/^0(\d)/,"$1"):"",day=curDay();
+      var it={u:"u"+Date.now(),t:t,k:f.k.value,n:n,b:f.b.value.trim()};
+      var q=f.q.value.trim();if(q)it.q=q;
+      (edits.add[day.d]=edits.add[day.d]||[]).push(it);saveEdits();redraw();
+    });
     dayEl.addEventListener("click",function(e){
       var d=e.target.closest(".det-btn");
       if(d){var p=document.getElementById(d.getAttribute("aria-controls")),open=p.hidden;p.hidden=!open;d.textContent=open?"收起":"細節";d.setAttribute("aria-expanded",open?"true":"false");return;}
+      if(e.target.closest(".edit-toggle")){editing=!editing;dayEl.classList.toggle("editing",editing);redraw();return;}
+      var del=e.target.closest(".del-btn");
+      if(del){
+        /* 按兩次才刪，避免誤觸 */
+        if(!del.classList.contains("armed")){del.classList.add("armed");del.textContent="再按一次確定刪除";return;}
+        var day=curDay(),it=day.items[Number(del.dataset.j)];
+        if(it.u)edits.add[day.d]=(edits.add[day.d]||[]).filter(function(a){return a.u!==it.u;});
+        else edits.del[swapKey(day,it)]=1;
+        saveEdits();redraw();return;
+      }
+      var rs=e.target.closest(".restore-btn");
+      if(rs){delete edits.del[rs.dataset.key];saveEdits();redraw();return;}
       var t=e.target.closest(".alt-btn,.alt-use,.alt-undo");
       if(t){
         var j=Number(t.dataset.j);
@@ -289,7 +354,7 @@
       Array.prototype.forEach.call(dayEl.querySelectorAll(".ev.now"),function(el){el.classList.remove("now");});
       if(DAYS[cur].iso!==iso)return null;
       var hit=null;
-      DAYS[cur].items.forEach(function(it,j){
+      viewDay(cur).items.forEach(function(it,j){
         var m=/^(\d{1,2}):(\d{2})$/.exec(it.t);
         if(m&&Number(m[1])*60+Number(m[2])<=mins)hit=j;
       });
