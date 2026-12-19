@@ -12,6 +12,7 @@
 - **完成修改後**，commit 並 `git push`，不用另外詢問。commit message 用繁體中文簡述改了什麼。
 - pull 遇到衝突時，先停下來跟使用者說明衝突內容，不要自行丟棄任何一方的修改。
 - **少推幾次**：一次修改做完、確認好再 push，不要每改一小步就推。
+- **大改先備份、確認後才覆蓋**（擁有者 2026-12-20 訂的）：大改（重構、大改樣式／版面、大量改行程、換資料結構）開始前，先在目前的 main 打備份 tag `git tag backup/YYYY-MM-DD-簡述` 並 `git push origin <tag>`，然後開新分支 `big/簡述` 動工，**不要直接改 main**。改好先用本機預覽、截圖給使用者看，使用者確認可行後才合併回 main 推上去（main 一推就會部署上線）。不可行就丟掉分支，舊版從 tag 還原。小修（改一兩站、錯字）照常直接改 main。
 - **推完確認部署成功**：部署由 `.github/workflows/deploy.yml`（GitHub Actions）負責，新的部署會自動取消舊的。push 後用 `gh run list --workflow deploy.yml --limit 1` 確認是 success，才跟使用者說已上線；失敗就用 `gh run view --log-failed` 查原因。錯誤是「No artifacts named github-pages」的話是 GitHub 偶發問題，直接 `gh run rerun <id>`。沒裝或沒登入 `gh` 的話，請使用者到 repo 的 Actions 頁面看。
 
 ## 溝通
