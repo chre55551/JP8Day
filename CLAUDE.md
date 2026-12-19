@@ -68,6 +68,7 @@
 - 新增檔案要加進 `sw.js` 的 `FILES`。改了 `FILES` 或快取策略時，把 `CACHE` 版本號加一。
 - **部署只公開網站檔案**：`.github/workflows/deploy.yml` 只把 `index.html`、`prep.html`、`sw.js`、`manifest.webmanifest`、`css/`、`js/`、`fonts/`、`icons/`、`images/` 複製到 `_site` 發佈；根目錄新增網站要用的檔案或資料夾時，要一起加進那行 `cp`。
 - **資安**：兩頁 `<head>` 有 CSP（只允許同站資源；行內那段主題 script 用 sha256 放行，**改了那段 script 要重算 hash**）、`noindex`。不要引入外部 script／字型／圖片 CDN；訂位代號、票號、護照這類個資一律不寫進 repo（訂位資料只存在裝置 localStorage `kansai8-booking`）。
+- **本機預覽**：`node docs/serve.js`（預設 http://localhost:8080/，只用 Node 內建模組，Windows／Mac 都能跑）。Claude 桌面版的 Code 分頁會讀 `.claude/launch.json` 自動啟動它，在右側預覽窗格顯示網站。
 - 改完要在瀏覽器確認畫面正常，再 push。用 `docs/tools.py`，不要另外寫臨時腳本：
   - `node docs/lint-data.js`：改資料後跑，檢查漏填的營業時間、座標、交通標籤顏色、重複 id。
   - `python3 docs/tools.py shot --day 2 --open --at "#days" --out x.png`：手機寬度截圖（`--theme dark`、`--page prep`、`--width 1280` 可換）。

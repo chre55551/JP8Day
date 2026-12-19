@@ -10,3 +10,7 @@ desktop.ini
 
 # 字型原始檔（docs/make-font.py 會自動下載）
 fonts/.src/
+
+# Claude Code 的本機資料（launch.json 要進 repo，其他不要）
+.claude/worktrees/
+.claude/settings.local.json
