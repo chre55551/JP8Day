@@ -15,7 +15,7 @@ var TODOS=[
   {id:"mokphoto",cat:"book",t:"MOK PHOTO 1/3 16:00 已預約（心齋橋自拍照相館），有變動用 LINE 找店家",href:"https://line.me/R/ti/p/@396ykpce",hl:"LINE"},
   {id:"katsuoji",cat:"check",due:"2026-12-15",t:"查勝尾寺 1/1 開放時間和元旦臨時巴士",when:"12 月中",href:"https://katsuo-ji-temple.or.jp/",hl:"官方網站"},
   {id:"teamlab",cat:"book",t:"teamLab Biovortex Kyoto（數位藝術美術館）1/2 下午的時段預約（14:45 左右）"},
-  {id:"fujitate",cat:"book",t:"訂 Fujitate 1/2 午餐 12:30（京都東山，店小位子少），順便問過年有沒有開",when:"電話 075-744-0199 或 IG 傳訊息",href:"https://www.instagram.com/fujitate_erika/",hl:"IG"},
+  {id:"fujitate",cat:"check",t:"確認 Fujitate 1/2 有沒有開（不訂位，直接去吃午餐）",when:"出發前看 IG，或打 075-744-0199",href:"https://www.instagram.com/fujitate_erika/",hl:"IG"},
   {id:"dinner-0102",cat:"book",t:"1/2 晚餐（四條・先斗町）店家選好後就訂位",when:"候選在備選「1/2 晚餐備選」；過年熱門店要早訂"},
   {id:"ukb-t2",cat:"check",t:"查神戶機場第 2 航廈的位置"},
   {id:"icoca",cat:"prep",due:"2026-12-28",t:"兩支 iPhone 加入 ICOCA 並儲值"},
