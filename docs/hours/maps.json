@@ -1,0 +1,1924 @@
+{
+ "12/29|HARBS 神戶クレフィ三宮店": {
+  "day": "12/29",
+  "iso": "2026-12-29",
+  "wd": "火",
+  "t": "11:50",
+  "n": "HARBS 神戶クレフィ三宮店",
+  "q": "HARBS 神戸クレフィ三宮店",
+  "m": true,
+  "r": "",
+  "ll": [
+   34.6933,
+   135.1962
+  ],
+  "hours": "11:00–20:00",
+  "maps": {
+   "name": "HARBS 神戸クレフィ三宮店",
+   "cat": "カフェ・喫茶",
+   "addr": "日本、〒650-0021 兵庫県神戸市中央区三宮町１丁目４−３ クレフィ三宮1F",
+   "phone": "+81 78-335-1010",
+   "web": "http://www.harbs.co.jp/",
+   "rating": "4.1",
+   "hours": [
+    "水曜日、11時00分～20時00分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/HARBS+%E7%A5%9E%E6%88%B8%E3%82%AF%E3%83%AC%E3%83%95%E3%82%A3%E4%B8%89%E5%AE%AE%E5%BA%97/@34.6909261,135.1930953,17z/data=!3m1!4b1!4m6!3m5!1s0x60008efb11c00001:0xd185199d06466852!8m2!3d34.6909261!4d135.1930953!16s%2Fg%2F1tdz98vv?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.6909261,
+   "lng": 135.1930953,
+   "distM": 388
+  },
+  "at": "2026-12-22T17:11:03.624Z"
+ },
+ "12/29|生田神社：參拜＋水占卜": {
+  "day": "12/29",
+  "iso": "2026-12-29",
+  "wd": "火",
+  "t": "12:40",
+  "n": "生田神社：參拜＋水占卜",
+  "q": "生田神社",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.6961,
+   135.1924
+  ],
+  "hours": "7:00–17:00；授與所 9:00–17:00",
+  "maps": {
+   "name": "生田神社",
+   "cat": "神社",
+   "addr": "日本、〒650-0011 兵庫県神戸市中央区下山手通１丁目２−１",
+   "phone": "+81 78-321-3851",
+   "web": "https://ikutajinja.or.jp/",
+   "rating": "4.3",
+   "hours": [
+    "水曜日、7時00分～16時30分",
+    "木曜日、7時00分～16時30分",
+    "金曜日、7時00分～16時30分",
+    "土曜日、7時00分～16時30分",
+    "日曜日、7時00分～16時30分",
+    "月曜日、7時00分～16時30分",
+    "火曜日、7時00分～16時30分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E7%94%9F%E7%94%B0%E7%A5%9E%E7%A4%BE/data=!4m7!3m6!1s0x60008ee3949fe0c1:0x263c6b7e07570848!8m2!3d34.6947159!4d135.1907243!16zL20vMDVnZG5k!19sChIJweCflOOOAGARSAhXB35rPCY?authuser=0&hl=ja&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+   "feed": false,
+   "picked": "生田神社",
+   "fromList": true,
+   "lat": 34.6947159,
+   "lng": 135.1907243,
+   "distM": 217
+  },
+  "at": "2026-12-22T17:11:16.394Z"
+ },
+ "12/29|DONQ 三宮店：買麵包": {
+  "day": "12/29",
+  "iso": "2026-12-29",
+  "wd": "火",
+  "t": "13:30",
+  "n": "DONQ 三宮店：買麵包",
+  "q": "ドンク 三宮店 三宮町2丁目",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.6914,
+   135.19
+  ],
+  "hours": "營業時間待查",
+  "maps": {
+   "name": "ドンク 三宮店",
+   "cat": "ベーカリー",
+   "addr": "日本、〒650-0021 兵庫県神戸市中央区三宮町２丁目９−６",
+   "phone": "+81 78-391-5481",
+   "web": "https://donq.co.jp/",
+   "rating": "4.0",
+   "hours": [
+    "水曜日、8時30分～20時00分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E3%83%89%E3%83%B3%E3%82%AF+%E4%B8%89%E5%AE%AE%E5%BA%97/@34.6902654,135.1906959,17z/data=!3m1!4b1!4m6!3m5!1s0x60008f0074321d1d:0xa04e49ec2a13ec98!8m2!3d34.6902654!4d135.1906959!16s%2Fg%2F11y5tw_nc8?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.6902654,
+   "lng": 135.1906959,
+   "distM": 141
+  },
+  "at": "2026-12-22T17:11:27.064Z"
+ },
+ "12/29|Comme Chinois：馬鈴薯麵包、可頌": {
+  "day": "12/29",
+  "iso": "2026-12-29",
+  "wd": "火",
+  "t": "13:55",
+  "n": "Comme Chinois：馬鈴薯麵包、可頌",
+  "q": "コム・シノワ 三宮ビル南館",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.6918,
+   135.1983
+  ],
+  "hours": "8:00–18:00，週一休",
+  "maps": {
+   "name": "コム・シノワ",
+   "cat": "カフェ・喫茶",
+   "addr": "日本、〒651-0087 兵庫県神戸市中央区御幸通７丁目１−１５ 地下",
+   "phone": "+81 78-242-1506",
+   "web": "http://www.comme-chinois.com/",
+   "rating": "4.2",
+   "hours": [
+    "水曜日、定休日"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E3%82%B3%E3%83%A0%E3%83%BB%E3%82%B7%E3%83%8E%E3%83%AF/@34.6924607,135.1966247,17z/data=!3m1!4b1!4m6!3m5!1s0x60008ef076d6cb45:0x538f498a12111638!8m2!3d34.6924607!4d135.1966247!16s%2Fg%2F1hm2yk77t?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.6924607,
+   "lng": 135.1966247,
+   "distM": 170
+  },
+  "at": "2026-12-22T17:11:37.760Z"
+ },
+ "12/29|神戶牛燒肉 WASSIA": {
+  "day": "12/29",
+  "iso": "2026-12-29",
+  "wd": "火",
+  "t": "14:30",
+  "n": "神戶牛燒肉 WASSIA",
+  "q": "神戸牛焼肉 WASSIA 三宮",
+  "m": true,
+  "r": "14:30",
+  "ll": [
+   34.6944,
+   135.1953
+  ],
+  "hours": "11:30–22:30",
+  "maps": {
+   "name": "神戸牛焼肉 WASSIA",
+   "cat": "焼肉店",
+   "addr": "日本、〒650-0012 兵庫県神戸市中央区北長狭通１丁目２０−２ JP三宮駅前 BLD8階",
+   "phone": "+81 78-391-3672",
+   "web": "https://kobebeef-wassia.foodre.jp/",
+   "rating": "4.8",
+   "hours": [
+    "水曜日、11時30分～22時30分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E7%A5%9E%E6%88%B8%E7%89%9B%E7%84%BC%E8%82%89+WASSIA/@34.6943358,135.1927598,17z/data=!3m1!4b1!4m6!3m5!1s0x60008f5b194dc4e1:0xe3a6e3473c1404e5!8m2!3d34.6943358!4d135.1927598!16s%2Fg%2F11f60zrq09?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.6943358,
+   "lng": 135.1927598,
+   "distM": 232
+  },
+  "at": "2026-12-22T17:11:48.432Z"
+ },
+ "12/29|ReX HAIR INTERNATIONAL 做頭髮": {
+  "day": "12/29",
+  "iso": "2026-12-29",
+  "wd": "火",
+  "t": "17:30",
+  "n": "ReX HAIR INTERNATIONAL 做頭髮",
+  "q": "ReX HAIR INTERNATIONAL 心斎橋",
+  "m": true,
+  "r": "17:30",
+  "ll": [
+   34.6738,
+   135.4993
+  ],
+  "hours": "營業時間待查",
+  "maps": {
+   "name": "ReX HAIR INTERNATIONAL",
+   "cat": "美容院",
+   "addr": "日本、〒542-0086 大阪府大阪市中央区西心斎橋１丁目１２−１１ アーバンスタイル心斎橋 3F",
+   "phone": "+81 6-6241-0665",
+   "web": "https://hairbook.jp/salons/42796/?utm_source=google&utm_medium=business+profile&utm_campaign=website",
+   "rating": "4.9",
+   "hours": [
+    "水曜日、10時30分～20時30分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/ReX+HAIR+INTERNATIONAL/@34.6745273,135.4981272,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e71a97ecca47:0xf0297dde51051928!8m2!3d34.6745273!4d135.4981272!16s%2Fg%2F11clvll9yk?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.6745273,
+   "lng": 135.4981272,
+   "distM": 134
+  },
+  "at": "2026-12-22T17:11:59.177Z"
+ },
+ "12/29|自然とお肉 green：招牌親子丼晚餐": {
+  "day": "12/29",
+  "iso": "2026-12-29",
+  "wd": "火",
+  "t": "21:00",
+  "n": "自然とお肉 green：招牌親子丼晚餐",
+  "q": "自然とお肉 green",
+  "m": true,
+  "r": "21:00",
+  "ll": [
+   34.6745,
+   135.4945
+  ],
+  "hours": "晚上 17:00–23:00",
+  "maps": {
+   "name": "自然とお肉 green",
+   "cat": "居酒屋",
+   "addr": "日本、〒550-0013 大阪府大阪市西区新町１丁目２４−１４ 1F西側",
+   "phone": "+81 6-6585-7602",
+   "web": "https://www.kabuwake.com/business/green",
+   "rating": "4.6",
+   "hours": [],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E8%87%AA%E7%84%B6%E3%81%A8%E3%81%8A%E8%82%89+green/@34.6762443,135.4955251,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e70e4f26cb95:0x6af387d397f56e7f!8m2!3d34.6762443!4d135.4955251!16s%2Fg%2F11v5q56_vv?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.6762443,
+   "lng": 135.4955251,
+   "distM": 215
+  },
+  "at": "2026-12-22T17:12:09.881Z"
+ },
+ "12/31|出門吃早餐": {
+  "day": "12/31",
+  "iso": "2026-12-31",
+  "wd": "木",
+  "t": "8:00",
+  "n": "出門吃早餐",
+  "q": "天神橋筋商店街",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.705,
+   135.512
+  ],
+  "hours": "",
+  "maps": {
+   "name": "天神橋筋商店街",
+   "cat": "商業地",
+   "addr": "日本、〒530-0041 大阪府大阪市北区天神橋２丁目３ 三丁目",
+   "phone": "",
+   "web": "https://www.tenjin123.com/",
+   "rating": "4.2",
+   "hours": [
+    "水曜日、24 時間営業"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E5%A4%A9%E7%A5%9E%E6%A9%8B%E7%AD%8B%E5%95%86%E5%BA%97%E8%A1%97/@34.7025467,135.5114541,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e6b952436f4d:0x92f854ad19b70657!8m2!3d34.7025467!4d135.5114541!16s%2Fm%2F0nbcs8c?authuser=0&hl=ja&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "picked": "天神橋筋商店街",
+   "fromList": true,
+   "lat": 34.7025467,
+   "lng": 135.5114541,
+   "distM": 277
+  },
+  "at": "2026-12-22T17:12:31.157Z"
+ },
+ "12/31|天滿市場（ぷららてんま）：逛市場＋買水果": {
+  "day": "12/31",
+  "iso": "2026-12-31",
+  "wd": "木",
+  "t": "9:00",
+  "n": "天滿市場（ぷららてんま）：逛市場＋買水果",
+  "q": "ぷららてんま",
+  "m": true,
+  "r": "",
+  "ll": [
+   34.7046,
+   135.5125
+  ],
+  "hours": "8:00–19:00",
+  "maps": {
+   "name": "ぷららてんま・天満市場",
+   "cat": "マーケット",
+   "addr": "日本、〒530-0033 大阪府大阪市北区池田町３−１",
+   "phone": "+81 6-4800-2878",
+   "web": "https://pulalatenma.com/",
+   "rating": "4.0",
+   "hours": [
+    "水曜日、8時00分～19時30分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E3%81%B7%E3%82%89%E3%82%89%E3%81%A6%E3%82%93%E3%81%BE%E3%83%BB%E5%A4%A9%E6%BA%80%E5%B8%82%E5%A0%B4/@34.7065966,135.5128955,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e6c77030a9e5:0x5f341508532c463!8m2!3d34.7065966!4d135.5128955!16s%2Fg%2F11g_vqml2w?authuser=0&hl=ja&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "picked": "ぷららてんま・天満市場",
+   "fromList": true,
+   "lat": 34.7065966,
+   "lng": 135.5128955,
+   "distM": 225
+  },
+  "at": "2026-12-22T17:12:52.460Z"
+ },
+ "12/31|Ult Coffee（順路可去）": {
+  "day": "12/31",
+  "iso": "2026-12-31",
+  "wd": "木",
+  "t": "10:30",
+  "n": "Ult Coffee（順路可去）",
+  "q": "Ult Coffee 京町堀",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.6878,
+   135.4955
+  ],
+  "hours": "8:00–18:00",
+  "maps": {
+   "name": "Ult Coffee Roasters",
+   "cat": "カフェ・喫茶",
+   "addr": "日本、〒550-0003 大阪府大阪市西区京町堀１丁目１１−６",
+   "phone": "+81 6-6485-7033",
+   "web": "https://www.instagram.com/ultcoffee.exp/",
+   "rating": "4.6",
+   "hours": [
+    "水曜日、8時00分～18時00分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/Ult+Coffee+Roasters/@34.6877502,135.4950316,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e75d00ca353f:0x8df2dd2c5008eb3b!8m2!3d34.6877502!4d135.4950316!16s%2Fg%2F11x1c6pkq_?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.6877502,
+   "lng": 135.4950316,
+   "distM": 43
+  },
+  "at": "2026-12-22T17:13:03.136Z"
+ },
+ "12/31|LUCUA／LUCUA 1100": {
+  "day": "12/31",
+  "iso": "2026-12-31",
+  "wd": "木",
+  "t": "12:40",
+  "n": "LUCUA／LUCUA 1100",
+  "q": "LUCUA osaka",
+  "m": true,
+  "r": "",
+  "ll": [
+   34.7035,
+   135.496
+  ],
+  "hours": "10:30–20:30",
+  "maps": {
+   "name": "ルクア大阪",
+   "cat": "ショッピング モール",
+   "addr": "日本、〒530-8558 大阪府大阪市北区梅田３丁目１−３",
+   "phone": "+81 6-6151-1111",
+   "web": "https://www.lucua.jp/?utm_source=google&utm_medium=maps&utm_campaign=gmb",
+   "rating": "4.0",
+   "hours": [
+    "水曜日、10時30分～20時30分"
+   ],
+   "notes": [
+    "【新年を華やかに迎える！椿のしめ縄飾りづくり🎍】 ルクア大阪では、12月4日（金）～6日（日）の3日間、「椿の華やかしめ縄飾りづくり ワークショップ」を開催します。 赤い椿をメインに、金の水引や2027年の干支であるひつじを組み合わせた、"
+   ],
+   "url": "https://www.google.com/maps/place/%E3%83%AB%E3%82%AF%E3%82%A2%E5%A4%A7%E9%98%AA/@34.7028866,135.4953236,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e68dc5aa6efd:0x6312408264b55d49!8m2!3d34.7028866!4d135.4953236!16s%2Fg%2F122xwd1g?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.7028866,
+   "lng": 135.4953236,
+   "distM": 92
+  },
+  "at": "2026-12-22T17:13:13.848Z"
+ },
+ "12/31|治一郎 GRAND FRONT 大阪店：布丁當飯後甜點": {
+  "day": "12/31",
+  "iso": "2026-12-31",
+  "wd": "木",
+  "t": "13:50",
+  "n": "治一郎 GRAND FRONT 大阪店：布丁當飯後甜點",
+  "q": "治一郎 グランフロント大阪店",
+  "m": true,
+  "r": "",
+  "ll": [
+   34.704,
+   135.495
+  ],
+  "hours": "跟 GRAND FRONT，除夕待查",
+  "maps": {
+   "name": "治一郎｜グランフロント大阪店",
+   "cat": "洋菓子店",
+   "addr": "日本、〒530-0011 大阪府大阪市北区大深町４−２０ グランフロント大阪 南館 地下1F",
+   "phone": "+81 6-6359-8383",
+   "web": "http://jiichiro.com/",
+   "rating": "4.2",
+   "hours": [
+    "水曜日、10時00分～20時00分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E6%B2%BB%E4%B8%80%E9%83%8E%EF%BD%9C%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E5%A4%A7%E9%98%AA%E5%BA%97/@34.7039185,135.4946932,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e7abc64fa3f3:0x1e5352fda20152e5!8m2!3d34.7039185!4d135.4946932!16s%2Fg%2F11gjh9yc3l?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.7039185,
+   "lng": 135.4946932,
+   "distM": 29
+  },
+  "at": "2026-12-22T17:13:24.524Z"
+ },
+ "12/31|芋屋金次郎 GRAND FRONT 大阪店": {
+  "day": "12/31",
+  "iso": "2026-12-31",
+  "wd": "木",
+  "t": "14:10",
+  "n": "芋屋金次郎 GRAND FRONT 大阪店",
+  "q": "芋屋金次郎 グランフロント大阪店",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.7041,
+   135.4955
+  ],
+  "hours": "10:00–21:00",
+  "maps": {
+   "name": "芋屋金次郎 グランフロント大阪店",
+   "cat": "和菓子屋",
+   "addr": "日本、〒530-0011 大阪府大阪市北区４ うめきた広場 地下1階 大阪市北区大深町４−１ グランフロント大阪",
+   "phone": "+81 6-6377-7421",
+   "web": "https://imokin.co.jp/shop/osaka",
+   "rating": "4.5",
+   "hours": [
+    "水曜日、10時00分～21時00分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E8%8A%8B%E5%B1%8B%E9%87%91%E6%AC%A1%E9%83%8E+%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E5%A4%A7%E9%98%AA%E5%BA%97/@34.7034236,135.4941943,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e740154f8fcb:0x22e1b9cf74422e77!8m2!3d34.7034236!4d135.4941943!16s%2Fg%2F11n7d4z09j?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.7034236,
+   "lng": 135.4941943,
+   "distM": 141
+  },
+  "at": "2026-12-22T17:13:35.186Z"
+ },
+ "12/31|大丸梅田 13F：Nintendo OSAKA＋哈利波特＋帕恰狗": {
+  "day": "12/31",
+  "iso": "2026-12-31",
+  "wd": "木",
+  "t": "14:30",
+  "n": "大丸梅田 13F：Nintendo OSAKA＋哈利波特＋帕恰狗",
+  "q": "Nintendo OSAKA 大丸梅田店",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.7014,
+   135.4965
+  ],
+  "hours": "10:00–20:00",
+  "maps": {
+   "name": "Nintendo OSAKA",
+   "cat": "ホビーショップ",
+   "addr": "日本、〒530-8202 大阪府大阪市北区梅田３丁目１−１ ルクア サウス 13F",
+   "phone": "",
+   "web": "https://www.nintendo.com/jp/officialstore/index.html",
+   "rating": "4.4",
+   "hours": [
+    "水曜日、10時00分～20時00分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/Nintendo+OSAKA/@34.701789,135.4965763,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e727312e0895:0x8cca3b3aba120205!8m2!3d34.701789!4d135.4965763!16s%2Fg%2F11jzph4g63?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.701789,
+   "lng": 135.4965763,
+   "distM": 44
+  },
+  "at": "2026-12-22T17:13:45.880Z"
+ },
+ "12/31|梅田 LOFT（阪神梅田本店 6 樓）：買 Eye Air 眼罩": {
+  "day": "12/31",
+  "iso": "2026-12-31",
+  "wd": "木",
+  "t": "15:00",
+  "n": "梅田 LOFT（阪神梅田本店 6 樓）：買 Eye Air 眼罩",
+  "q": "梅田ロフト 阪神梅田本店",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.7008,
+   135.4986
+  ],
+  "hours": "10:00–20:00",
+  "maps": {
+   "name": "梅田ロフト",
+   "cat": "雑貨店",
+   "addr": "日本、〒530-8224 大阪府大阪市北区梅田１丁目１３−１３ 阪神梅田本店 6F",
+   "phone": "+81 6-6136-6275",
+   "web": "https://www.loft.co.jp/shop_list/detail.php?shop_id=143&utm_source=google&utm_medium=my_business&utm_campaign=loft_umeda",
+   "rating": "3.9",
+   "hours": [
+    "水曜日、10時00分～20時00分"
+   ],
+   "notes": [
+    "【年末年始の営業時間について】 年末年始は通常の営業時間と異なる場合がございます。 実際の営業時間は、ロフトHPの店舗情報をご確認ください。"
+   ],
+   "url": "https://www.google.com/maps/place/%E6%A2%85%E7%94%B0%E3%83%AD%E3%83%95%E3%83%88/@34.7012059,135.4986119,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e6911d161d4b:0xe0c26dfbf97f759d!8m2!3d34.7012059!4d135.4986119!16s%2Fg%2F1tff7hl3?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.7012059,
+   "lng": 135.4986119,
+   "distM": 45
+  },
+  "at": "2026-12-22T17:13:56.513Z"
+ },
+ "12/31|阪神梅田本店 B1：買伴手禮": {
+  "day": "12/31",
+  "iso": "2026-12-31",
+  "wd": "木",
+  "t": "15:20",
+  "n": "阪神梅田本店 B1：買伴手禮",
+  "q": "阪神梅田本店",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.7008,
+   135.4986
+  ],
+  "hours": "10:00–20:00",
+  "maps": {
+   "name": "阪神梅田本店",
+   "cat": "デパート",
+   "addr": "日本、〒530-8224 大阪府大阪市北区梅田１丁目１３−１３",
+   "phone": "+81 6-6345-1201",
+   "web": "https://www.hanshin-dept.jp/",
+   "rating": "4.0",
+   "hours": [
+    "水曜日、10時00分～20時00分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E9%98%AA%E7%A5%9E%E6%A2%85%E7%94%B0%E6%9C%AC%E5%BA%97/@34.7012797,135.4983196,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e692a4c14d3d:0x90d1a08a6875bee8!8m2!3d34.7012797!4d135.4983196!16s%2Fg%2F1tdc0jjg?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.7012797,
+   "lng": 135.4983196,
+   "distM": 59
+  },
+  "at": "2026-12-22T17:14:07.716Z"
+ },
+ "12/31|阪急梅田本店 B1 Grand Calbee": {
+  "day": "12/31",
+  "iso": "2026-12-31",
+  "wd": "木",
+  "t": "15:45",
+  "n": "阪急梅田本店 B1 Grand Calbee",
+  "q": "Grand Calbee 阪急うめだ本店",
+  "m": true,
+  "r": "",
+  "ll": [
+   34.7025,
+   135.499
+  ],
+  "hours": "10:00–20:00",
+  "maps": {
+   "name": "グラン カルビー｜阪急うめだ本店 B1",
+   "cat": "菓子店",
+   "addr": "日本、〒530-0017 大阪府大阪市北区角田町８−７ 阪急百貨店 阪急うめだ本店 B1 食品",
+   "phone": "+81 6-6361-1381",
+   "web": "http://www.calbee.co.jp/grandcalbee/",
+   "rating": "3.9",
+   "hours": [
+    "水曜日、10時00分～20時00分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E3%82%B0%E3%83%A9%E3%83%B3+%E3%82%AB%E3%83%AB%E3%83%93%E3%83%BC%EF%BD%9C%E9%98%AA%E6%80%A5%E3%81%86%E3%82%81%E3%81%A0%E6%9C%AC%E5%BA%97+B1/@34.702424,135.4984859,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e692f1c550eb:0x2574cd8fc86e86f5!8m2!3d34.702424!4d135.4984859!16s%2Fg%2F11b6mr9hx6?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.702424,
+   "lng": 135.4984859,
+   "distM": 48
+  },
+  "at": "2026-12-22T17:14:18.385Z"
+ },
+ "12/31|Sugar Butter Tree＋BATON d'OR（阪急 B1）": {
+  "day": "12/31",
+  "iso": "2026-12-31",
+  "wd": "木",
+  "t": "16:00",
+  "n": "Sugar Butter Tree＋BATON d'OR（阪急 B1）",
+  "q": "シュガーバターの木 阪急うめだ店",
+  "m": true,
+  "r": "",
+  "ll": [
+   34.7025,
+   135.499
+  ],
+  "hours": "10:00–20:00",
+  "maps": {
+   "name": "シュガーバターの木 阪急うめだ店",
+   "cat": "洋菓子店",
+   "addr": "日本、〒530-8350 大阪府大阪市北区角田町８−７ 阪急うめだ本店 地下１階",
+   "phone": "+81 6-6361-1381",
+   "web": "https://www.sugarbuttertree.jp/?utm_source=google&utm_medium=maps&utm_campaign=umeda_gmb2209",
+   "rating": "4.3",
+   "hours": [
+    "水曜日、10時00分～20時00分"
+   ],
+   "notes": [
+    "【あの商品が通販で復活🔥】 『Jagabee×シュガーバターの木 シュガじゃが』が12月21日より復活販売.ᐟ.ᐟ シュガーバター仕上げのクセになる甘じょっぱさ🤤🧈 年末年始の帰省土産にいかがですか？ ＝＝＝ 【商品名】Jagabee"
+   ],
+   "url": "https://www.google.com/maps/place/%E3%82%B7%E3%83%A5%E3%82%AC%E3%83%BC%E3%83%90%E3%82%BF%E3%83%BC%E3%81%AE%E6%9C%A8+%E9%98%AA%E6%80%A5%E3%81%86%E3%82%81%E3%81%A0%E5%BA%97/@34.7023631,135.4985024,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e692ee26d9c9:0x30ebf6daa90c4bc3!8m2!3d34.7023631!4d135.4985024!16s%2Fg%2F12hqs2zsr?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.7023631,
+   "lng": 135.4985024,
+   "distM": 48
+  },
+  "at": "2026-12-22T17:14:29.602Z"
+ },
+ "12/31|梅田藍天大廈空中庭園": {
+  "day": "12/31",
+  "iso": "2026-12-31",
+  "wd": "木",
+  "t": "16:35",
+  "n": "梅田藍天大廈空中庭園",
+  "q": "梅田スカイビル 空中庭園展望台",
+  "m": true,
+  "r": "",
+  "ll": [
+   34.7053,
+   135.4905
+  ],
+  "hours": "9:30–22:30，最後入場 22:00",
+  "maps": {
+   "name": "梅田スカイビル 空中庭園展望台",
+   "cat": "展望台",
+   "addr": "日本、〒531-6039 大阪府大阪市北区大淀中１丁目１−８８ 梅田スカイビル",
+   "phone": "+81 6-6440-3855",
+   "web": "https://www.skybldg.co.jp/observatory/",
+   "rating": "4.4",
+   "hours": [
+    "水曜日、9時30分～22時30分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E6%A2%85%E7%94%B0%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%93%E3%83%AB+%E7%A9%BA%E4%B8%AD%E5%BA%AD%E5%9C%92%E5%B1%95%E6%9C%9B%E5%8F%B0/@34.7054375,135.4903279,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e6889aeab56d:0x47c0e47c5c90e387!8m2!3d34.7054375!4d135.4903279!16s%2Fg%2F11cn942lr_?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.7054375,
+   "lng": 135.4903279,
+   "distM": 22
+  },
+  "at": "2026-12-22T17:14:40.788Z"
+ },
+ "12/31|Life 太融寺店：買宵夜和元旦早餐": {
+  "day": "12/31",
+  "iso": "2026-12-31",
+  "wd": "木",
+  "t": "19:15",
+  "n": "Life 太融寺店：買宵夜和元旦早餐",
+  "q": "ライフ 太融寺店",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.7028,
+   135.5036
+  ],
+  "hours": "平常 8:00–24:00",
+  "maps": {
+   "name": "ライフ太融寺店",
+   "cat": "スーパーマーケット",
+   "addr": "日本、〒530-0055 大阪府大阪市北区野崎町８−１",
+   "phone": "+81 6-6367-0011",
+   "web": "https://store.lifecorp.jp/detail/west237/?utm_source=google&utm_medium=gbp&utm_campaign=map",
+   "rating": "3.8",
+   "hours": [
+    "水曜日、8時00分～0時00分"
+   ],
+   "notes": [
+    ". ＼クリスマス＆年末年始のお買い物はライフで🍀／ 今年も残すところあとわずか。 イベントごとが増えてくるシーズンです💨 ライフでは、クリスマスや年末年始に おすすめの商品を豊富に取り揃えております💪 期間限定品もあるので、ぜひこの機"
+   ],
+   "url": "https://www.google.com/maps/place/%E3%83%A9%E3%82%A4%E3%83%95%E5%A4%AA%E8%9E%8D%E5%AF%BA%E5%BA%97/@34.7013211,135.5061161,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e6ea76d8b72b:0xcd634e322abb16c2!8m2!3d34.7013211!4d135.5061161!16s%2Fg%2F11r987x4c?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.7013211,
+   "lng": 135.5061161,
+   "distM": 283
+  },
+  "at": "2026-12-22T17:14:51.506Z"
+ },
+ "12/31|回飯店休息，換上保暖衣物": {
+  "day": "12/31",
+  "iso": "2026-12-31",
+  "wd": "木",
+  "t": "20:00",
+  "n": "回飯店休息，換上保暖衣物",
+  "q": "Apartment Hotel 11 東梅田",
+  "m": false,
+  "r": "",
+  "ll": null,
+  "hours": "",
+  "maps": {
+   "name": "Apartment Hotel 11 Higashi Umeda",
+   "cat": "",
+   "addr": "日本、〒530-0026 大阪府大阪市北区神山町９−２８",
+   "phone": "",
+   "web": "https://apartmenthotel11.com/",
+   "rating": "4.6",
+   "hours": [],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/Apartment+Hotel+11+Higashi+Umeda/@34.7032591,135.5054441,17z/data=!4m9!3m8!1s0x6000e7a784b09431:0xb1573e870810c454!5m2!4m1!1i2!8m2!3d34.7032591!4d135.5054441!16s%2Fg%2F11xd1xzc51?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.7032591,
+   "lng": 135.5054441
+  },
+  "at": "2026-12-22T17:15:03.284Z"
+ },
+ "1/1|露天神社（お初天神）初詣": {
+  "day": "1/1",
+  "iso": "2027-01-01",
+  "wd": "金",
+  "t": "8:30",
+  "n": "露天神社（お初天神）初詣",
+  "q": "露天神社 お初天神",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.6996,
+   135.5
+  ],
+  "hours": "授與所 9:00–21:00（初詣期間）",
+  "maps": {
+   "name": "露天神社（お初天神）",
+   "cat": "神社",
+   "addr": "日本、〒530-0057 大阪府大阪市北区曾根崎２丁目５−４",
+   "phone": "+81 6-6311-0895",
+   "web": "https://www.tuyutenjin.com/",
+   "rating": "4.2",
+   "hours": [
+    "水曜日、6時00分～23時00分",
+    "木曜日、6時00分～23時00分",
+    "金曜日、6時00分～23時00分",
+    "土曜日、6時00分～23時00分",
+    "日曜日、6時00分～23時00分",
+    "月曜日、6時00分～23時00分",
+    "火曜日、6時00分～23時00分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/search/?api=1&query=%E9%9C%B2%E5%A4%A9%E7%A5%9E%E7%A4%BE%20%E3%81%8A%E5%88%9D%E5%A4%A9%E7%A5%9E",
+   "feed": false,
+   "lat": null,
+   "lng": null
+  },
+  "at": "2026-12-22T17:15:05.606Z"
+ },
+ "1/1|新世界・通天閣": {
+  "day": "1/1",
+  "iso": "2027-01-01",
+  "wd": "金",
+  "t": "10:00",
+  "n": "新世界・通天閣",
+  "q": "通天閣",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.6525,
+   135.5063
+  ],
+  "hours": "通天閣 9:00–22:00",
+  "maps": {
+   "name": "通天閣",
+   "cat": "展望台",
+   "addr": "日本、〒556-0002 大阪府大阪市浪速区恵美須東１丁目１８−６",
+   "phone": "+81 6-6641-9555",
+   "web": "https://www.tsutenkaku.co.jp/",
+   "rating": "4.1",
+   "hours": [
+    "水曜日、9時00分～21時45分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E9%80%9A%E5%A4%A9%E9%96%A3/@34.6524992,135.5063058,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e76077e042ff:0xe5cbcf56def44557!8m2!3d34.6524992!4d135.5063058!16zL20vMDJia3do?authuser=0&hl=ja&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "picked": "通天閣",
+   "fromList": true,
+   "lat": 34.6524992,
+   "lng": 135.5063058,
+   "distM": 1
+  },
+  "at": "2026-12-22T17:15:27.102Z"
+ },
+ "1/1|串カツだるま 新世界總本店": {
+  "day": "1/1",
+  "iso": "2027-01-01",
+  "wd": "金",
+  "t": "11:30",
+  "n": "串カツだるま 新世界總本店",
+  "q": "串カツだるま 新世界総本店",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.652,
+   135.506
+  ],
+  "hours": "11:00–22:30（假日 10:30 開）",
+  "maps": {
+   "name": "元祖串かつ だるま 新世界総本店",
+   "cat": "串揚げ、串カツ店",
+   "addr": "日本、〒556-0002 大阪府大阪市浪速区恵美須東２丁目３−９",
+   "phone": "+81 6-6645-7056",
+   "web": "https://www.kushikatu-daruma.com/location/shinsekai",
+   "rating": "4.1",
+   "hours": [
+    "水曜日、11時00分～22時30分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E5%85%83%E7%A5%96%E4%B8%B2%E3%81%8B%E3%81%A4+%E3%81%A0%E3%82%8B%E3%81%BE+%E6%96%B0%E4%B8%96%E7%95%8C%E7%B7%8F%E6%9C%AC%E5%BA%97/@34.6515704,135.5062032,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e76009075ee5:0xeed4bda269c8a677!8m2!3d34.6515704!4d135.5062032!16s%2Fg%2F1x5fb7fm?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.6515704,
+   "lng": 135.5062032,
+   "distM": 51
+  },
+  "at": "2026-12-22T17:15:38.264Z"
+ },
+ "1/1|勝尾寺：勝運達摩": {
+  "day": "1/1",
+  "iso": "2027-01-01",
+  "wd": "金",
+  "t": "14:20",
+  "n": "勝尾寺：勝運達摩",
+  "q": "勝尾寺",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.8701,
+   135.497
+  ],
+  "hours": "8:00–17:00",
+  "maps": {
+   "name": "勝運の寺 勝尾寺",
+   "cat": "仏教寺院",
+   "addr": "日本、〒562-8508 大阪府箕面市粟生間谷２９１４−１",
+   "phone": "+81 72-721-7010",
+   "web": "http://www.katsuo-ji-temple.or.jp/",
+   "rating": "4.6",
+   "hours": [
+    "水曜日、8時00分～17時00分",
+    "木曜日、8時00分～17時00分",
+    "金曜日、8時00分～17時00分",
+    "土曜日、8時00分～18時00分",
+    "日曜日、8時00分～17時00分",
+    "月曜日、8時00分～17時00分",
+    "火曜日、8時00分～17時00分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E5%8B%9D%E9%81%8B%E3%81%AE%E5%AF%BA+%E5%8B%9D%E5%B0%BE%E5%AF%BA/data=!4m7!3m6!1s0x6000f979e7347fb5:0xd5ec671c17a3d34!8m2!3d34.8657752!4d135.491087!16s%2Fm%2F02609fz!19sChIJtX8053n5AGARND16wXHGXg0?authuser=0&hl=ja&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+   "feed": false,
+   "picked": "勝運の寺 勝尾寺",
+   "fromList": true,
+   "lat": 34.8657752,
+   "lng": 135.491087,
+   "distM": 723
+  },
+  "at": "2026-12-22T17:15:50.970Z"
+ },
+ "1/1|唐吉訶德梅田本店": {
+  "day": "1/1",
+  "iso": "2027-01-01",
+  "wd": "金",
+  "t": "20:00",
+  "n": "唐吉訶德梅田本店",
+  "q": "ドン・キホーテ 梅田本店",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.703,
+   135.5014
+  ],
+  "hours": "24 小時",
+  "maps": {
+   "name": "ドン・キホーテ 梅田本店",
+   "cat": "ディスカウント ストア",
+   "addr": "日本、〒530-0018 大阪府大阪市北区小松原町４−１６",
+   "phone": "+81 570-046-411",
+   "web": "https://www.donki.com/store/shop_detail.php?shop_id=275",
+   "rating": "3.7",
+   "hours": [
+    "水曜日、24 時間営業"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86+%E6%A2%85%E7%94%B0%E6%9C%AC%E5%BA%97/@34.7032174,135.5009133,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e69367fac88d:0x5b220971a20fdd53!8m2!3d34.7032174!4d135.5009133!16s%2Fg%2F1v5_99ry?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.7032174,
+   "lng": 135.5009133,
+   "distM": 51
+  },
+  "at": "2026-12-22T17:16:02.128Z"
+ },
+ "1/2|清水寺": {
+  "day": "1/2",
+  "iso": "2027-01-02",
+  "wd": "土",
+  "t": "6:15",
+  "n": "清水寺",
+  "q": "清水寺",
+  "m": true,
+  "r": "",
+  "ll": [
+   34.9949,
+   135.785
+  ],
+  "hours": "6:00–18:00",
+  "maps": {
+   "name": "清水寺",
+   "cat": "仏教寺院",
+   "addr": "日本、〒605-0862 京都府京都市東山区清水１丁目２９４",
+   "phone": "+81 75-551-1234",
+   "web": "https://www.kiyomizudera.or.jp/",
+   "rating": "4.6",
+   "hours": [
+    "水曜日、6時00分～18時00分",
+    "木曜日、6時00分～18時00分",
+    "金曜日、6時00分～18時00分",
+    "土曜日、6時00分～18時00分",
+    "日曜日、6時00分～18時00分",
+    "月曜日、6時00分～18時00分",
+    "火曜日、6時00分～18時00分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/search/?api=1&query=%E6%B8%85%E6%B0%B4%E5%AF%BA",
+   "feed": false,
+   "lat": null,
+   "lng": null
+  },
+  "at": "2026-12-22T17:16:04.752Z"
+ },
+ "1/2|三年坂 → 二年坂 → 八坂庚申堂 → 八坂塔": {
+  "day": "1/2",
+  "iso": "2027-01-02",
+  "wd": "土",
+  "t": "7:30",
+  "n": "三年坂 → 二年坂 → 八坂庚申堂 → 八坂塔",
+  "q": "八坂の塔",
+  "m": true,
+  "r": "",
+  "ll": [
+   34.9985,
+   135.7795
+  ],
+  "hours": "街道隨時",
+  "maps": {
+   "name": "法観寺",
+   "cat": "仏教寺院",
+   "addr": "日本、〒605-0862 京都府京都市東山区八坂上町３８８ 京都市東山区清水",
+   "phone": "+81 75-551-2417",
+   "web": "",
+   "rating": "4.6",
+   "hours": [
+    "水曜日、定休日",
+    "木曜日、定休日",
+    "金曜日、定休日",
+    "土曜日、10時00分～15時00分",
+    "日曜日、10時00分～15時00分",
+    "月曜日、定休日",
+    "火曜日、定休日"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E6%B3%95%E8%A6%B3%E5%AF%BA/data=!4m7!3m6!1s0x600108c560f8c421:0xb1cb2441e0223549!8m2!3d34.9985591!4d135.7791783!16s%2Fg%2F1213jcgj!19sChIJIcT4YMUIAWARSTUi4EEky7E?authuser=0&hl=ja&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+   "feed": false,
+   "picked": "法観寺",
+   "fromList": true,
+   "lat": 34.9985591,
+   "lng": 135.7791783,
+   "distM": 30
+  },
+  "at": "2026-12-22T17:16:17.466Z"
+ },
+ "1/2|七味家本舖 清水本店": {
+  "day": "1/2",
+  "iso": "2027-01-02",
+  "wd": "土",
+  "t": "9:30",
+  "n": "七味家本舖 清水本店",
+  "q": "七味家本舗 清水本店",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.9965,
+   135.7815
+  ],
+  "hours": "9:30–18:00",
+  "maps": {
+   "name": "七味家本舗",
+   "cat": "調味料専門店",
+   "addr": "日本、〒605-0862 京都府京都市東山区清水２丁目２２１",
+   "phone": "+81 120-540-738",
+   "web": "http://www.shichimiya.co.jp/",
+   "rating": "4.3",
+   "hours": [
+    "水曜日、9時30分～17時30分"
+   ],
+   "notes": [
+    "＼【オンラインショップ限定】🎍✨／ 初登場！七味家の『感謝の福箱セット』🎁 ＜12月28日(月) 17:00まで・年内発送可＞ 日頃のご愛顧に感謝を込めて、七味家本舗の人気商品をぎゅっと詰め込んだ特別な『福箱』をご用意いたしました！ 年"
+   ],
+   "url": "https://www.google.com/maps/place/%E4%B8%83%E5%91%B3%E5%AE%B6%E6%9C%AC%E8%88%97/@34.9963109,135.7807854,17z/data=!3m1!4b1!4m6!3m5!1s0x600108d1d9ef58f1:0xb4318afcd4048f2a!8m2!3d34.9963109!4d135.7807854!16s%2Fg%2F1td47wl3?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.9963109,
+   "lng": 135.7807854,
+   "distM": 68
+  },
+  "at": "2026-12-22T17:16:28.111Z"
+ },
+ "1/2|よーじや 祇園本店": {
+  "day": "1/2",
+  "iso": "2027-01-02",
+  "wd": "土",
+  "t": "10:30",
+  "n": "よーじや 祇園本店",
+  "q": "よーじや 祇園本店",
+  "m": false,
+  "r": "",
+  "ll": [
+   35.0036,
+   135.7745
+  ],
+  "hours": "週六 10:30–19:00",
+  "maps": {
+   "name": "よーじや 祇園本店",
+   "cat": "化粧品店",
+   "addr": "日本、〒605-0073 京都府京都市東山区祇園町北側２７０−１１",
+   "phone": "",
+   "web": "https://www.yojiya.co.jp/",
+   "rating": "4.0",
+   "hours": [
+    "水曜日、10時30分～18時30分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E3%82%88%E3%83%BC%E3%81%98%E3%82%84+%E7%A5%87%E5%9C%92%E6%9C%AC%E5%BA%97/@35.0039528,135.7752298,17z/data=!3m1!4b1!4m6!3m5!1s0x600108c18e37f9af:0x2c325acafdfde036!8m2!3d35.0039528!4d135.7752298!16s%2Fg%2F11c1783wq4?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 35.0039528,
+   "lng": 135.7752298,
+   "distM": 77
+  },
+  "at": "2026-12-22T17:16:38.779Z"
+ },
+ "1/2|花見小路 → 祇園白川・巽橋": {
+  "day": "1/2",
+  "iso": "2027-01-02",
+  "wd": "土",
+  "t": "11:15",
+  "n": "花見小路 → 祇園白川・巽橋",
+  "q": "巽橋 祇園白川",
+  "m": false,
+  "r": "",
+  "ll": [
+   35.0055,
+   135.7745
+  ],
+  "hours": "街道隨時",
+  "maps": {
+   "name": "巽橋",
+   "cat": "橋",
+   "addr": "日本、〒605-0084 京都府京都市東山区清本町３７２ 祇園巽橋",
+   "phone": "",
+   "web": "https://www.okeihan.net/navi/bridge/bridge04.php",
+   "rating": "4.6",
+   "hours": [
+    "水曜日、24 時間営業"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E5%B7%BD%E6%A9%8B/@35.0055745,135.7745134,17z/data=!3m1!4b1!4m6!3m5!1s0x6001090e3143f9ab:0xd7b6c8827f77a128!8m2!3d35.0055745!4d135.7745134!16s%2Fg%2F11n_7_28rn?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 35.0055745,
+   "lng": 135.7745134,
+   "distM": 8
+  },
+  "at": "2026-12-22T17:16:49.474Z"
+ },
+ "1/2|Fujitate：午餐": {
+  "day": "1/2",
+  "iso": "2027-01-02",
+  "wd": "土",
+  "t": "12:30",
+  "n": "Fujitate：午餐",
+  "q": "Fujitate 京都 東山区亀井町",
+  "m": true,
+  "r": "",
+  "ll": [
+   35.0019,
+   135.7724
+  ],
+  "hours": "午餐 11:30–15:00",
+  "maps": {
+   "name": "和 藤たて",
+   "cat": "和食店",
+   "addr": "日本、〒605-0803 京都府京都市東山区亀井町５９番地",
+   "phone": "+81 75-744-0199",
+   "web": "https://www.instagram.com/fujitate_erika?igsh=cTVyYW92c2U3ZHpl",
+   "rating": "4.9",
+   "hours": [
+    "水曜日、定休日"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E5%92%8C+%E8%97%A4%E3%81%9F%E3%81%A6/@35.0018932,135.772446,17z/data=!3m1!4b1!4m6!3m5!1s0x6001097ea3d9e863:0x7f9da74c7520d4a!8m2!3d35.0018932!4d135.772446!16s%2Fg%2F11l9jh6qn2?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 35.0018932,
+   "lng": 135.772446,
+   "distM": 4
+  },
+  "at": "2026-12-22T17:17:00.179Z"
+ },
+ "1/2|錦市場：飯後邊走邊吃": {
+  "day": "1/2",
+  "iso": "2027-01-02",
+  "wd": "土",
+  "t": "13:45",
+  "n": "錦市場：飯後邊走邊吃",
+  "q": "錦市場",
+  "m": false,
+  "r": "",
+  "ll": [
+   35.005,
+   135.765
+  ],
+  "hours": "店家各異",
+  "maps": {
+   "name": "錦市場",
+   "cat": "マーケット",
+   "addr": "日本、〒604-8055 京都府京都市中京区",
+   "phone": "+81 75-211-3882",
+   "web": "https://www.kyoto-nishiki.or.jp/",
+   "rating": "4.3",
+   "hours": [],
+   "notes": [
+    "歳末のお買い物を錦市場が応援！ 錦市場商店街では、2026年11月28日（土）～12月8日（火）まで、 「錦市場プレミアム商品券」を錦市場組合事務所にて販売いたします。 販売時間は10：30～17：00です。 ￥13,000分の商品券を￥1"
+   ],
+   "url": "https://www.google.com/maps/place/%E9%8C%A6%E5%B8%82%E5%A0%B4/@35.0050258,135.764723,17z/data=!3m1!4b1!4m6!3m5!1s0x6001089ccd8ccb4f:0xb69ea31001ec6c9c!8m2!3d35.0050258!4d135.764723!16s%2Fm%2F03d6_6p?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 35.0050258,
+   "lng": 135.764723,
+   "distM": 25
+  },
+  "at": "2026-12-22T17:17:11.304Z"
+ },
+ "1/2|Direct Coffee（順路可去）": {
+  "day": "1/2",
+  "iso": "2027-01-02",
+  "wd": "土",
+  "t": "14:20",
+  "n": "Direct Coffee（順路可去）",
+  "q": "Direct Coffee 京都",
+  "m": false,
+  "r": "",
+  "ll": [
+   35.005,
+   135.762
+  ],
+  "hours": "11:00–18:00",
+  "maps": {
+   "name": "Direct Coffee Kyoto",
+   "cat": "コーヒーショップ・喫茶店",
+   "addr": "日本、〒604-8072 京都府京都市中京区八百屋町１０６−２",
+   "phone": "",
+   "web": "https://instagram.com/directcoffee_kyoto?utm_medium=copy_link",
+   "rating": "4.5",
+   "hours": [
+    "水曜日、11時00分～18時00分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/Direct+Coffee+Kyoto/@35.007434,135.7660708,17z/data=!3m1!4b1!4m6!3m5!1s0x600109682cb83dfb:0x210dfe874d45ac09!8m2!3d35.007434!4d135.7660708!16s%2Fg%2F11fr6xvv66?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 35.007434,
+   "lng": 135.7660708,
+   "distM": 459
+  },
+  "at": "2026-12-22T17:17:21.957Z"
+ },
+ "1/2|teamLab Biovortex Kyoto（數位藝術美術館）": {
+  "day": "1/2",
+  "iso": "2027-01-02",
+  "wd": "土",
+  "t": "14:45",
+  "n": "teamLab Biovortex Kyoto（數位藝術美術館）",
+  "q": "teamLab Biovortex Kyoto",
+  "m": true,
+  "r": "",
+  "ll": [
+   34.9815,
+   135.7605
+  ],
+  "hours": "約 9:00–21:00，預約時段制",
+  "maps": {
+   "name": "チームラボ バイオヴォルテックス 京都 - 大成建設",
+   "cat": "現代美術館",
+   "addr": "日本、〒601-8006 京都府京都市南区東九条東岩本町２１−５",
+   "phone": "+81 75-634-3923",
+   "web": "https://www.teamlab.art/jp/e/kyoto/",
+   "rating": "4.6",
+   "hours": [
+    "水曜日、9時00分～21時00分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E3%83%81%E3%83%BC%E3%83%A0%E3%83%A9%E3%83%9C+%E3%83%90%E3%82%A4%E3%82%AA%E3%83%B4%E3%82%A9%E3%83%AB%E3%83%86%E3%83%83%E3%82%AF%E3%82%B9+%E4%BA%AC%E9%83%BD+-+%E5%A4%A7%E6%88%90%E5%BB%BA%E8%A8%AD/@34.9837159,135.7649368,17z/data=!3m1!4b1!4m6!3m5!1s0x600109006b176e51:0xa7ae7cff3e9c03b!8m2!3d34.9837159!4d135.7649368!16s%2Fg%2F11xfr5r4dg?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.9837159,
+   "lng": 135.7649368,
+   "distM": 473
+  },
+  "at": "2026-12-22T17:17:32.613Z"
+ },
+ "1/2|肉のおだきち 伏見稲荷本店：整隻生蝦壓的蝦餅": {
+  "day": "1/2",
+  "iso": "2027-01-02",
+  "wd": "土",
+  "t": "17:15",
+  "n": "肉のおだきち 伏見稲荷本店：整隻生蝦壓的蝦餅",
+  "q": "肉のおだきち 伏見稲荷本店",
+  "m": true,
+  "r": "",
+  "ll": [
+   34.9668,
+   135.77
+  ],
+  "hours": "11:00–19:00",
+  "maps": {
+   "name": "肉のおだきち 伏見稲荷本店",
+   "cat": "肉料理店",
+   "addr": "日本、〒612-0806 京都府京都市伏見区深草開土町２−３",
+   "phone": "+81 75-600-9608",
+   "web": "",
+   "rating": "4.6",
+   "hours": [
+    "水曜日、10時00分～20時30分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E8%82%89%E3%81%AE%E3%81%8A%E3%81%A0%E3%81%8D%E3%81%A1+%E4%BC%8F%E8%A6%8B%E7%A8%B2%E8%8D%B7%E6%9C%AC%E5%BA%97/@34.9678945,135.771991,17z/data=!3m1!4b1!4m6!3m5!1s0x60010f3cfe9fc761:0xcd34d5842a0d34f4!8m2!3d34.9678945!4d135.771991!16s%2Fg%2F11l24bv_mf?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.9678945,
+   "lng": 135.771991,
+   "distM": 218
+  },
+  "at": "2026-12-22T17:17:43.272Z"
+ },
+ "1/2|晚餐：四條・先斗町一帶": {
+  "day": "1/2",
+  "iso": "2027-01-02",
+  "wd": "土",
+  "t": "18:00",
+  "n": "晚餐：四條・先斗町一帶",
+  "q": "先斗町",
+  "m": false,
+  "r": "",
+  "ll": [
+   35.006,
+   135.771
+  ],
+  "hours": "",
+  "maps": {
+   "name": "先斗町",
+   "cat": "観光名所",
+   "addr": "日本、〒604-8015 京都府京都市中京区東木屋町通四条上る鍋屋町２３１−２３２",
+   "phone": "",
+   "web": "",
+   "rating": "4.5",
+   "hours": [],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E5%85%88%E6%96%97%E7%94%BA/@35.004736,135.771104,17z/data=!3m1!4b1!4m6!3m5!1s0x6001090061c3cc2b:0xc94decd262021d50!8m2!3d35.004736!4d135.771104!16s%2Fg%2F11yp5jdhpf?authuser=0&hl=ja&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "picked": "先斗町",
+   "fromList": true,
+   "lat": 35.004736,
+   "lng": 135.771104,
+   "distM": 141
+  },
+  "at": "2026-12-22T17:18:04.565Z"
+ },
+ "1/2|鴨川夜散步 → 回梅田": {
+  "day": "1/2",
+  "iso": "2027-01-02",
+  "wd": "土",
+  "t": "20:00",
+  "n": "鴨川夜散步 → 回梅田",
+  "q": "四条大橋 鴨川",
+  "m": false,
+  "r": "",
+  "ll": [
+   35.004,
+   135.7715
+  ],
+  "hours": "",
+  "maps": {
+   "name": "四条大橋",
+   "cat": "橋",
+   "addr": "日本、〒604-8014 京都府京都市中京区",
+   "phone": "",
+   "web": "",
+   "rating": "4.6",
+   "hours": [
+    "水曜日、24 時間営業"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E5%9B%9B%E6%9D%A1%E5%A4%A7%E6%A9%8B/@35.0038394,135.7715331,17z/data=!3m1!4b1!4m6!3m5!1s0x60010900738f5ca9:0x50b41dc5544a6242!8m2!3d35.0038394!4d135.7715331!16s%2Fg%2F122dlg13?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 35.0038394,
+   "lng": 135.7715331,
+   "distM": 18
+  },
+  "at": "2026-12-22T17:18:15.207Z"
+ },
+ "1/3|おにぎり ごりちゃん 中崎町本店：早餐": {
+  "day": "1/3",
+  "iso": "2027-01-03",
+  "wd": "日",
+  "t": "7:15",
+  "n": "おにぎり ごりちゃん 中崎町本店：早餐",
+  "q": "おにぎり ごりちゃん 中崎町本店",
+  "m": true,
+  "r": "",
+  "ll": [
+   34.708,
+   135.505
+  ],
+  "hours": "7:00 開，關門待查",
+  "maps": {
+   "name": "おにぎりごりちゃん 中崎町本店",
+   "cat": "和食店",
+   "addr": "日本、〒530-0016 大阪府大阪市北区中崎１丁目５−２０ ＴＫビル １階",
+   "phone": "+81 6-6147-6607",
+   "web": "https://tabelog.com/osaka/A2701/A270101/27135093",
+   "rating": "4.9",
+   "hours": [
+    "水曜日、7時00分～20時30分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E3%81%8A%E3%81%AB%E3%81%8E%E3%82%8A%E3%81%94%E3%82%8A%E3%81%A1%E3%82%83%E3%82%93+%E4%B8%AD%E5%B4%8E%E7%94%BA%E6%9C%AC%E5%BA%97/@34.7071179,135.5058786,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e74506766bdd:0x49304f9852e856a8!8m2!3d34.7071179!4d135.5058786!16s%2Fg%2F11shtj6gl0?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.7071179,
+   "lng": 135.5058786,
+   "distM": 127
+  },
+  "at": "2026-12-22T17:18:25.921Z"
+ },
+ "1/3|興福寺 → 奈良公園餵鹿": {
+  "day": "1/3",
+  "iso": "2027-01-03",
+  "wd": "日",
+  "t": "9:00",
+  "n": "興福寺 → 奈良公園餵鹿",
+  "q": "奈良公園",
+  "m": true,
+  "r": "",
+  "ll": [
+   34.685,
+   135.843
+  ],
+  "hours": "公園隨時",
+  "maps": {
+   "name": "奈良公園",
+   "cat": "公園",
+   "addr": "日本、奈良県",
+   "phone": "+81 742-22-0375",
+   "web": "https://www3.pref.nara.jp/park/",
+   "rating": "4.6",
+   "hours": [],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E5%A5%88%E8%89%AF%E5%85%AC%E5%9C%92/@34.685047,135.843012,17z/data=!3m1!4b1!4m6!3m5!1s0x60013996bd8c6061:0xf96cacf357447456!8m2!3d34.685047!4d135.843012!16s%2Fm%2F02pwmjl?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.685047,
+   "lng": 135.843012,
+   "distM": 5
+  },
+  "at": "2026-12-22T17:18:37.184Z"
+ },
+ "1/3|中谷堂": {
+  "day": "1/3",
+  "iso": "2027-01-03",
+  "wd": "日",
+  "t": "10:45",
+  "n": "中谷堂",
+  "q": "中谷堂 奈良",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.682,
+   135.829
+  ],
+  "hours": "10:00–19:00",
+  "maps": {
+   "name": "中谷堂",
+   "cat": "和菓子屋",
+   "addr": "日本、〒630-8217 奈良県奈良市橋本町２９",
+   "phone": "+81 742-23-0141",
+   "web": "http://www.nakatanidou.jp/",
+   "rating": "4.3",
+   "hours": [
+    "水曜日、10時00分～18時00分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E4%B8%AD%E8%B0%B7%E5%A0%82/@34.681943,135.8288995,17z/data=!3m1!4b1!4m6!3m5!1s0x6001398812073c9b:0xca16527bbdfdc288!8m2!3d34.681943!4d135.8288995!16s%2Fg%2F11bwyxtz0r?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.681943,
+   "lng": 135.8288995,
+   "distM": 11
+  },
+  "at": "2026-12-22T17:18:47.828Z"
+ },
+ "1/3|麺に光を 別邸：拉麵午餐": {
+  "day": "1/3",
+  "iso": "2027-01-03",
+  "wd": "日",
+  "t": "12:30",
+  "n": "麺に光を 別邸：拉麵午餐",
+  "q": "麺に光を 別邸",
+  "m": true,
+  "r": "",
+  "ll": [
+   34.661,
+   135.5005
+  ],
+  "hours": "午餐 11:30–15:00",
+  "maps": {
+   "name": "麺に光を 別邸",
+   "cat": "ラーメン屋",
+   "addr": "日本、〒556-0011 大阪府大阪市浪速区難波中１丁目１８−８",
+   "phone": "",
+   "web": "https://www.instagram.com/ramen_menhika02?igsh=emlmZjVmeGFpZnk5",
+   "rating": "4.7",
+   "hours": [
+    "水曜日、定休日"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E9%BA%BA%E3%81%AB%E5%85%89%E3%82%92+%E5%88%A5%E9%82%B8/@34.6639418,135.5002763,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e76a01bc2bef:0x552f33b405b6418c!8m2!3d34.6639418!4d135.5002763!16s%2Fg%2F11q8r_j5qp?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.6639418,
+   "lng": 135.5002763,
+   "distM": 328
+  },
+  "at": "2026-12-22T17:18:58.506Z"
+ },
+ "1/3|法善寺橫丁": {
+  "day": "1/3",
+  "iso": "2027-01-03",
+  "wd": "日",
+  "t": "13:30",
+  "n": "法善寺橫丁",
+  "q": "法善寺横丁",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.668,
+   135.503
+  ],
+  "hours": "隨時",
+  "maps": {
+   "name": "法善寺横丁",
+   "cat": "商業地",
+   "addr": "日本、〒542-0076 大阪府大阪市中央区難波１丁目１",
+   "phone": "",
+   "web": "",
+   "rating": "4.4",
+   "hours": [],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E6%B3%95%E5%96%84%E5%AF%BA%E6%A8%AA%E4%B8%81/@34.6681187,135.5026104,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e714c5508663:0x1aee0e0c59df68d2!8m2!3d34.6681187!4d135.5026104!16s%2Fg%2F11f0l4kp_3?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.6681187,
+   "lng": 135.5026104,
+   "distM": 38
+  },
+  "at": "2026-12-22T17:19:09.152Z"
+ },
+ "1/3|黑門市場": {
+  "day": "1/3",
+  "iso": "2027-01-03",
+  "wd": "日",
+  "t": "14:00",
+  "n": "黑門市場",
+  "q": "黒門市場",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.6655,
+   135.5065
+  ],
+  "hours": "店家各異",
+  "maps": {
+   "name": "黒門市場",
+   "cat": "マーケット",
+   "addr": "日本、〒542-0073 大阪府大阪市中央区日本橋２丁目４−１",
+   "phone": "+81 6-6631-0007",
+   "web": "https://kuromon.com/jp/",
+   "rating": "4.1",
+   "hours": [
+    "水曜日、9時00分～17時00分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E9%BB%92%E9%96%80%E5%B8%82%E5%A0%B4/@34.6653511,135.5062417,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e741e541225d:0xac1d2c78be23c141!8m2!3d34.6653511!4d135.5062417!16s%2Fm%2F0nbf11h?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.6653511,
+   "lng": 135.5062417,
+   "distM": 29
+  },
+  "at": "2026-12-22T17:19:19.832Z"
+ },
+ "1/3|橘通（堀江）": {
+  "day": "1/3",
+  "iso": "2027-01-03",
+  "wd": "日",
+  "t": "14:50",
+  "n": "橘通（堀江）",
+  "q": "立花通り オレンジストリート 堀江",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.672,
+   135.494
+  ],
+  "hours": "店家各異",
+  "maps": {
+   "name": "立花通り（オレンジストリート）",
+   "cat": "商業地",
+   "addr": "日本、〒550-0015 大阪府大阪市西区南堀江９",
+   "phone": "",
+   "web": "https://osaka-info.jp/spot/tachibana-dori-orange-street/",
+   "rating": "3.9",
+   "hours": [],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E7%AB%8B%E8%8A%B1%E9%80%9A%E3%82%8A%EF%BC%88%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%EF%BC%89/@34.671036,135.4962765,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e70fa155bba1:0xbefda50df56e3bef!8m2!3d34.671036!4d135.4962765!16s%2Fg%2F11bx1qrk9g?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.671036,
+   "lng": 135.4962765,
+   "distM": 234
+  },
+  "at": "2026-12-22T17:19:30.445Z"
+ },
+ "1/3|LiLo Coffee Roasters（順路可去）": {
+  "day": "1/3",
+  "iso": "2027-01-03",
+  "wd": "日",
+  "t": "15:25",
+  "n": "LiLo Coffee Roasters（順路可去）",
+  "q": "LiLo Coffee Roasters",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.6735,
+   135.499
+  ],
+  "hours": "11:00–23:00",
+  "maps": {
+   "name": "LiLo Coffee Roasters",
+   "cat": "コーヒーショップ・喫茶店",
+   "addr": "日本、〒542-0086 大阪府大阪市中央区西心斎橋１丁目１０−２８ １階",
+   "phone": "+81 6-6227-8666",
+   "web": "https://coffee.liloinveve.com/",
+   "rating": "4.8",
+   "hours": [
+    "水曜日、11時00分～23時00分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/LiLo+Coffee+Roasters/@34.6740723,135.4980336,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e71a9f6e3fd5:0xe2179a06c106d486!8m2!3d34.6740723!4d135.4980336!16s%2Fg%2F11b6bmkl7r?authuser=0&hl=ja&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "picked": "LiLo Coffee Roasters",
+   "fromList": true,
+   "lat": 34.6740723,
+   "lng": 135.4980336,
+   "distM": 109
+  },
+  "at": "2026-12-22T17:19:51.885Z"
+ },
+ "1/3|MOK PHOTO：拍兩人合照": {
+  "day": "1/3",
+  "iso": "2027-01-03",
+  "wd": "日",
+  "t": "16:00",
+  "n": "MOK PHOTO：拍兩人合照",
+  "q": "Mok.photo 心斎橋",
+  "m": false,
+  "r": "16:00",
+  "ll": [
+   34.6773,
+   135.5014
+  ],
+  "hours": "營業時間待查",
+  "maps": {
+   "name": "MokPhoto セルフィースタジオ",
+   "cat": "撮影スタジオ",
+   "addr": "日本、〒542-0085 大阪府大阪市中央区心斎橋筋１丁目３−２９ 405号室",
+   "phone": "",
+   "web": "https://mokphoto.jp/",
+   "rating": "5.0",
+   "hours": [
+    "水曜日、14時00分～21時00分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/MokPhoto+%E3%82%BB%E3%83%AB%E3%83%95%E3%82%A3%E3%83%BC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA/@34.6742725,135.5019588,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e7215714a2d5:0x86938cee622fb4!8m2!3d34.6742725!4d135.5019588!16s%2Fg%2F11m6431sjk?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.6742725,
+   "lng": 135.5019588,
+   "distM": 340
+  },
+  "at": "2026-12-22T17:20:02.522Z"
+ },
+ "1/3|道頓堀": {
+  "day": "1/3",
+  "iso": "2027-01-03",
+  "wd": "日",
+  "t": "17:00",
+  "n": "道頓堀",
+  "q": "道頓堀 グリコサイン",
+  "m": true,
+  "r": "",
+  "ll": [
+   34.6688,
+   135.5013
+  ],
+  "hours": "隨時",
+  "maps": {
+   "name": "グリコサイン",
+   "cat": "展示",
+   "addr": "日本、〒542-0071 大阪府大阪市中央区道頓堀１丁目１０−３",
+   "phone": "+81 120-917-111",
+   "web": "https://www.glico.com/jp/health/contents/glicosign/",
+   "rating": "4.5",
+   "hours": [],
+   "notes": [
+    "臨時休業"
+   ],
+   "url": "https://www.google.com/maps/place/%E3%82%B0%E3%83%AA%E3%82%B3%E3%82%B5%E3%82%A4%E3%83%B3/@34.6689189,135.5010687,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e71493ce71e9:0x5b59203ed8fd29bf!8m2!3d34.6689189!4d135.5010687!16s%2Fg%2F1hc631704?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.6689189,
+   "lng": 135.5010687,
+   "distM": 25
+  },
+  "at": "2026-12-22T17:20:13.160Z"
+ },
+ "1/3|法善寺 山かづ：鰻魚飯晚餐": {
+  "day": "1/3",
+  "iso": "2027-01-03",
+  "wd": "日",
+  "t": "18:00",
+  "n": "法善寺 山かづ：鰻魚飯晚餐",
+  "q": "法善寺 山かづ",
+  "m": false,
+  "r": "18:00",
+  "ll": [
+   34.6683,
+   135.5024
+  ],
+  "hours": "營業時間待查",
+  "maps": {
+   "name": "地焼うなぎ 法善寺山かづ",
+   "cat": "うなぎ料理店",
+   "addr": "日本、〒542-0076 大阪府大阪市中央区難波１丁目１−１６",
+   "phone": "+81 6-6211-5800",
+   "web": "https://www.tablecheck.com/shops/hozenji-yamakazu/reserve?utm_source=google",
+   "rating": "4.6",
+   "hours": [
+    "水曜日、11時00分～14時00分、17時30分～22時00分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E5%9C%B0%E7%84%BC%E3%81%86%E3%81%AA%E3%81%8E+%E6%B3%95%E5%96%84%E5%AF%BA%E5%B1%B1%E3%81%8B%E3%81%A5/@34.6681428,135.502417,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e7f7c92fc28b:0xc05cbedded0400e7!8m2!3d34.6681428!4d135.502417!16s%2Fg%2F11k3kjtzbc?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.6681428,
+   "lng": 135.502417,
+   "distM": 18
+  },
+  "at": "2026-12-22T17:20:23.831Z"
+ },
+ "1/3|心齋橋筋商店街 → 唐吉訶德道頓堀店": {
+  "day": "1/3",
+  "iso": "2027-01-03",
+  "wd": "日",
+  "t": "19:30",
+  "n": "心齋橋筋商店街 → 唐吉訶德道頓堀店",
+  "q": "ドン・キホーテ 道頓堀店",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.669,
+   135.503
+  ],
+  "hours": "唐吉訶德 24 小時",
+  "maps": {
+   "name": "ドン・キホーテ 道頓堀店",
+   "cat": "ディスカウント ストア",
+   "addr": "日本、〒542-0084 大阪府大阪市中央区宗右衛門町７−１３",
+   "phone": "+81 570-026-511",
+   "web": "https://www.donki.com/store/shop_detail.php?shop_id=110",
+   "rating": "3.8",
+   "hours": [
+    "水曜日、24 時間営業"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86+%E9%81%93%E9%A0%93%E5%A0%80%E5%BA%97/@34.6692979,135.5026443,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e714602937cd:0x26b149a204023d46!8m2!3d34.6692979!4d135.5026443!16s%2Fg%2F1tdqtf4t?authuser=0&hl=ja&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "picked": "ドン・キホーテ 道頓堀店",
+   "fromList": true,
+   "lat": 34.6692979,
+   "lng": 135.5026443,
+   "distM": 46
+  },
+  "at": "2026-12-22T17:20:45.110Z"
+ },
+ "1/4|丸久小山園 本社工場・本店：一早排隊買抹茶": {
+  "day": "1/4",
+  "iso": "2027-01-04",
+  "wd": "月",
+  "t": "8:45",
+  "n": "丸久小山園 本社工場・本店：一早排隊買抹茶",
+  "q": "丸久小山園 本社工場 本店",
+  "m": true,
+  "r": "",
+  "ll": [
+   34.9045,
+   135.7785
+  ],
+  "hours": "9:00–17:00",
+  "maps": {
+   "name": "丸久小山園 本社工場・本店",
+   "cat": "茶葉販売店",
+   "addr": "日本、〒611-0042 京都府宇治市小倉町寺内８６",
+   "phone": "+81 774-20-0909",
+   "web": "https://www.marukyu-koyamaen.co.jp/",
+   "rating": "4.2",
+   "hours": [],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E4%B8%B8%E4%B9%85%E5%B0%8F%E5%B1%B1%E5%9C%92+%E6%9C%AC%E7%A4%BE%E5%B7%A5%E5%A0%B4%E3%83%BB%E6%9C%AC%E5%BA%97/@34.8956191,135.7854588,17z/data=!3m1!4b1!4m6!3m5!1s0x6001104dd82f10b5:0x7c91dcc21a7b2e57!8m2!3d34.8956191!4d135.7854588!16s%2Fg%2F1tgc9dsd?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.8956191,
+   "lng": 135.7854588,
+   "distM": 1174
+  },
+  "at": "2026-12-22T17:20:55.753Z"
+ },
+ "1/4|HOHO HOJICHA 焙茶専門店 宇治本店：買焙茶粉": {
+  "day": "1/4",
+  "iso": "2027-01-04",
+  "wd": "月",
+  "t": "10:15",
+  "n": "HOHO HOJICHA 焙茶専門店 宇治本店：買焙茶粉",
+  "q": "HOHO HOJICHA 宇治本店",
+  "m": true,
+  "r": "",
+  "ll": [
+   34.8895,
+   135.802
+  ],
+  "hours": "10:00–18:00",
+  "maps": {
+   "name": "HOHO HOJICHA 焙茶専門店 宇治本店",
+   "cat": "カフェ・喫茶",
+   "addr": "日本、〒611-0021 京都府宇治市宇治妙楽51−２",
+   "phone": "+81 774-22-0977",
+   "web": "https://www.hohohojicha.com/",
+   "rating": "4.0",
+   "hours": [
+    "水曜日、10時00分～18時00分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/HOHO+HOJICHA+%E7%84%99%E8%8C%B6%E5%B0%82%E9%96%80%E5%BA%97+%E5%AE%87%E6%B2%BB%E6%9C%AC%E5%BA%97/@34.8918243,135.8054053,17z/data=!3m1!4b1!4m6!3m5!1s0x60011161d6fd4d3d:0xb18a5b17ab34eff0!8m2!3d34.8918243!4d135.8054053!16s%2Fg%2F11kktkrym2?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.8918243,
+   "lng": 135.8054053,
+   "distM": 404
+  },
+  "at": "2026-12-22T17:21:06.419Z"
+ },
+ "1/4|お菓子のワキモト：買煎餅": {
+  "day": "1/4",
+  "iso": "2027-01-04",
+  "wd": "月",
+  "t": "10:45",
+  "n": "お菓子のワキモト：買煎餅",
+  "q": "お菓子のワキモト 宇治",
+  "m": true,
+  "r": "",
+  "ll": [
+   34.891,
+   135.8035
+  ],
+  "hours": "9:00–18:00",
+  "maps": {
+   "name": "お菓子のワキモト",
+   "cat": "菓子店",
+   "addr": "日本、〒611-0021 京都府宇治市宇治妙楽１６０−８",
+   "phone": "+81 774-21-2995",
+   "web": "",
+   "rating": "5.0",
+   "hours": [
+    "水曜日、9時00分～18時00分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E3%81%8A%E8%8F%93%E5%AD%90%E3%81%AE%E3%83%AF%E3%82%AD%E3%83%A2%E3%83%88/@34.8908103,135.8033442,17z/data=!3m1!4b1!4m6!3m5!1s0x600111096c27a3c1:0x6ec6a8323796f948!8m2!3d34.8908103!4d135.8033442!16s%2Fg%2F1tdzwmc6?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.8908103,
+   "lng": 135.8033442,
+   "distM": 25
+  },
+  "at": "2026-12-22T17:21:17.097Z"
+ },
+ "1/4|宇治橋 → 平等院表參道": {
+  "day": "1/4",
+  "iso": "2027-01-04",
+  "wd": "月",
+  "t": "11:15",
+  "n": "宇治橋 → 平等院表參道",
+  "q": "平等院表参道",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.8905,
+   135.806
+  ],
+  "hours": "店家各異",
+  "maps": {
+   "name": "平等院表参道",
+   "cat": "観光名所",
+   "addr": "日本、〒611-0021 京都府宇治市宇治蓮華",
+   "phone": "",
+   "web": "https://b-omotesando.com/list.html",
+   "rating": "4.5",
+   "hours": [],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E5%B9%B3%E7%AD%89%E9%99%A2%E8%A1%A8%E5%8F%82%E9%81%93/@34.891707,135.806012,17z/data=!3m1!4b1!4m6!3m5!1s0x60011141df33d5cb:0x6c5b1239f4b3743f!8m2!3d34.891707!4d135.806012!16s%2Fg%2F11pxfdxj_g?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.891707,
+   "lng": 135.806012,
+   "distM": 134
+  },
+  "at": "2026-12-22T17:21:27.734Z"
+ },
+ "1/4|宇治神社（兔子神社）": {
+  "day": "1/4",
+  "iso": "2027-01-04",
+  "wd": "月",
+  "t": "12:30",
+  "n": "宇治神社（兔子神社）",
+  "q": "宇治神社",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.8915,
+   135.8105
+  ],
+  "hours": "授與所約 9:00–16:00",
+  "maps": {
+   "name": "宇治神社",
+   "cat": "神社",
+   "addr": "日本、〒611-0021 京都府宇治市宇治山田１",
+   "phone": "+81 774-21-3041",
+   "web": "http://uji-jinja.com/",
+   "rating": "4.2",
+   "hours": [
+    "水曜日、24 時間営業",
+    "木曜日、24 時間営業",
+    "金曜日、24 時間営業",
+    "土曜日、24 時間営業",
+    "日曜日、24 時間営業",
+    "月曜日、24 時間営業",
+    "火曜日、24 時間営業"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%87%E6%B2%BB%E7%A5%9E%E7%A4%BE",
+   "feed": false,
+   "lat": null,
+   "lng": null
+  },
+  "at": "2026-12-22T17:21:29.864Z"
+ },
+ "1/4|中華そば 桐麺 梅田店：晚餐": {
+  "day": "1/4",
+  "iso": "2027-01-04",
+  "wd": "月",
+  "t": "19:40",
+  "n": "中華そば 桐麺 梅田店：晚餐",
+  "q": "中華そば 桐麺 梅田店 LINKS UMEDA",
+  "m": true,
+  "r": "",
+  "ll": [
+   34.7056,
+   135.497
+  ],
+  "hours": "營業時間待查",
+  "maps": {
+   "name": "中華そば 桐麺 梅田店",
+   "cat": "ラーメン屋",
+   "addr": "日本、〒530-0011 大阪府大阪市北区大深町１−１ リンクス梅田 B1F",
+   "phone": "+81 6-4256-5595",
+   "web": "https://kirimenjapan.com/",
+   "rating": "4.3",
+   "hours": [
+    "水曜日、11時00分～23時00分"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E4%B8%AD%E8%8F%AF%E3%81%9D%E3%81%B0+%E6%A1%90%E9%BA%BA+%E6%A2%85%E7%94%B0%E5%BA%97/@34.7046442,135.4969758,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e7000c4868d3:0x6ab22576c6e1f60a!8m2!3d34.7046442!4d135.4969758!16s%2Fg%2F11zkpzhpz3?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.7046442,
+   "lng": 135.4969758,
+   "distM": 106
+  },
+  "at": "2026-12-22T17:21:40.528Z"
+ },
+ "1/4|唐吉訶德梅田本店：最後補貨": {
+  "day": "1/4",
+  "iso": "2027-01-04",
+  "wd": "月",
+  "t": "21:00",
+  "n": "唐吉訶德梅田本店：最後補貨",
+  "q": "ドン・キホーテ 梅田本店",
+  "m": false,
+  "r": "",
+  "ll": [
+   34.703,
+   135.5014
+  ],
+  "hours": "24 小時",
+  "maps": {
+   "name": "ドン・キホーテ 梅田本店",
+   "cat": "ディスカウント ストア",
+   "addr": "日本、〒530-0018 大阪府大阪市北区小松原町４−１６",
+   "phone": "+81 570-046-411",
+   "web": "https://www.donki.com/store/shop_detail.php?shop_id=275",
+   "rating": "3.7",
+   "hours": [
+    "水曜日、24 時間営業"
+   ],
+   "notes": [],
+   "url": "https://www.google.com/maps/place/%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86+%E6%A2%85%E7%94%B0%E6%9C%AC%E5%BA%97/@34.7032174,135.5009133,17z/data=!3m1!4b1!4m6!3m5!1s0x6000e69367fac88d:0x5b220971a20fdd53!8m2!3d34.7032174!4d135.5009133!16s%2Fg%2F1v5_99ry?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+   "feed": false,
+   "lat": 34.7032174,
+   "lng": 135.5009133,
+   "distM": 51
+  },
+  "at": "2026-12-22T17:21:51.166Z"
+ }
+}

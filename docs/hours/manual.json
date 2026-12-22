@@ -1,0 +1,208 @@
+{
+ "1/2|Fujitate：午餐": {
+  "verdict": "closed",
+  "summary": "年末最後營業日 12/25，新年 1/5 起營業；1/2 沒開",
+  "evidence": [
+   {
+    "src": "Instagram @fujitate_erika 貼文（2026-12-16 左右）",
+    "url": "https://www.instagram.com/p/Dg866DCT68O/",
+    "quote": "当店の最終営業日では２５日金曜日でございます。"
+   },
+   {
+    "src": "同一則貼文，店家回覆留言（2026-12-23）",
+    "url": "https://www.instagram.com/p/Dg866DCT68O/",
+    "quote": "年始は５日より営業しますが、定休日が水曜日と第4火曜の為、６日はお休みしております。"
+   }
+  ],
+  "extra": "IG 簡介：お昼は御膳で1000円程／夜はアラカルトあり／会席は前日迄予約。定休日 水曜日、第 4 火曜。",
+  "checked": "2026-12-23"
+ },
+ "12/31|Ult Coffee（順路可去）": {
+  "verdict": "likely",
+  "summary": "12/31 沒列在休業日，應照常 8:00–18:00；1/1 休、1/2–1/4 營業",
+  "evidence": [
+   {
+    "src": "Instagram @ultcoffee.exp 年末年始公告（2026-12-21）",
+    "url": "https://www.instagram.com/p/DhJ3whACWQA/",
+    "quote": "1/1（金）休業／1/2（土）〜1/4（月）営業 8:00–18:00／1/5（火）〜1/7（木）休業"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "1/2|Direct Coffee（順路可去）": {
+  "verdict": "likely",
+  "summary": "週六 9:00–18:00（行程寫 11:00–18:00 是平日時間）；12 月公休只公告 12/1、12/7，過年還沒公告",
+  "evidence": [
+   {
+    "src": "Instagram @directcoffee_kyoto 簡介（2026-12-23 看）",
+    "url": "https://www.instagram.com/directcoffee_kyoto/",
+    "quote": "Mon-Fri / 11am - 6pm／Sat-Sun / 9am - 6pm／Closed day → 12/1、7"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "1/3|麺に光を 別邸：拉麵午餐": {
+  "verdict": "likely",
+  "summary": "午餐 11:30–15:00；每週在 IG 貼營業表、定休日在 X 公告，過年的還沒公告（最新到 12/22）；1/3 是週日，平常公休週三、四",
+  "evidence": [
+   {
+    "src": "Instagram @ramen_menhika02 簡介（2026-12-23 看）",
+    "url": "https://www.instagram.com/ramen_menhika02/",
+    "quote": "営業時間11:30〜15:00 18:00〜20:30(l.o）21:00 … 定休日はツイッターで告知"
+   },
+   {
+    "src": "Instagram 每週營業表貼文（最新 12/18–12/22）",
+    "url": "https://www.instagram.com/ramen_menhika02/",
+    "quote": "12月16日(水)17日(木)は休みとなります"
+   },
+   {
+    "src": "X @menhika02",
+    "url": "https://x.com/menhika02",
+    "quote": "最新貼文 12/4，尚無年末年始公告"
+   }
+  ],
+  "extra": "12/27 重查 IG 和 X 的年末年始營業表",
+  "checked": "2026-12-22"
+ },
+ "1/3|おにぎり ごりちゃん 中崎町本店：早餐": {
+  "verdict": "likely",
+  "summary": "每天 7:00–20:30（賣完就打烊），沒有固定公休；過年公告還沒看到",
+  "evidence": [
+   {
+    "src": "食べログ店家頁（店家 2026/09 更新）",
+    "url": "https://tabelog.com/osaka/A2701/A270101/27135093/",
+    "quote": "営業時間 月・火・水・木・金・土・日・祝日 07:00 - 20:30 ■ 売り切れ次第終了"
+   },
+   {
+    "src": "Instagram @onigiri_gorichan_nakazaki 精選動態「定休日なし」",
+    "url": "https://www.instagram.com/onigiri_gorichan_nakazaki/",
+    "quote": "6/19(月)から 定休日がなくなります"
+   }
+  ],
+  "identity": "食べログ地址 中崎町1-5-20、電話 06-6147-6607，跟 Google Maps 一致",
+  "extra": "行程寫「不定休，看 IG」已過時，實際是沒有固定公休",
+  "checked": "2026-12-22"
+ },
+ "12/31|芋屋金次郎 GRAND FRONT 大阪店": {
+  "verdict": "open",
+  "summary": "12/31 營業 10:00–18:00（行程 14:10 到）",
+  "evidence": [
+   {
+    "src": "芋屋金次郎官網 年末年始營業公告（2026-11-16）",
+    "url": "https://imokin.co.jp/news/shop_news/info_hidaka/4555.html",
+    "quote": "グランフロント大阪店｜12月30日 通常営業｜12月31日 10:00～18:00"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "12/31|治一郎 GRAND FRONT 大阪店：布丁當飯後甜點": {
+  "verdict": "likely",
+  "summary": "官網公告：直營店照所在商場時間，要看 GRAND FRONT 大阪 12/31 營業時間",
+  "evidence": [
+   {
+    "src": "治一郎官網 年末年始營業公告（2026-12-14）",
+    "url": "https://jiichiro.com/news/2026/12/14/3350/",
+    "quote": "■その他の直営店 各商業施設に準じます。"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "12/31|阪神梅田本店 B1：買伴手禮": {
+  "verdict": "open",
+  "summary": "12/31 B1 9:30–18:00；1/1、1/2 全館休",
+  "evidence": [
+   {
+    "src": "阪神梅田本店官網 年末年始の営業について",
+    "url": "https://www.hanshin-dept.jp/hshonten/index.html",
+    "quote": "●12月31日（木）◎地下1階・1階：午前9時30分～午後6時／●1月1日（金・祝）、2日（土）は全館休業"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "12/31|梅田 LOFT（阪神梅田本店 6 樓）：買 Eye Air 眼罩": {
+  "verdict": "open",
+  "summary": "12/31 10:00–18:00；1/1、1/2 休",
+  "evidence": [
+   {
+    "src": "LOFT 梅田店 年末年始の営業日・営業時間のご案内",
+    "url": "https://www.loft.co.jp/shop_list/info.php?shop_id=143&info_id=728111",
+    "quote": "●12月31日(木) 午前10時～午後6時／●1月1日(金・祝)、2日(土) 休業"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "12/31|Life 太融寺店：買宵夜和元旦早餐": {
+  "verdict": "open",
+  "summary": "12/31 8:00–20:00；1/1–1/3 休（1/4 10:00 起）",
+  "evidence": [
+   {
+    "src": "Life 太融寺店 店舖頁",
+    "url": "https://store.lifecorp.jp/detail/west237/",
+    "quote": "・12月31日(木) あさ8時(2階：あさ9時)～よる8時／・1月1日(金)～3日(日) 休業"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "12/31|LUCUA／LUCUA 1100": {
+  "verdict": "open",
+  "summary": "12/31 全館 18:00 關；1/1 全館休",
+  "evidence": [
+   {
+    "src": "LUCUA 官網 年末年始の営業について",
+    "url": "https://www.lucua.jp/information/",
+    "quote": "12月31日（木）：全館 18:00閉店／1月1日（金・祝）：全館 休館"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "1/1|露天神社（お初天神）初詣": {
+  "verdict": "open",
+  "summary": "12/31 夜到 1/1 通宵開門；1/1 授與所 0:00–21:00",
+  "evidence": [
+   {
+    "src": "露天神社 令和9年 初詣のお知らせ",
+    "url": "https://tuyutenjin.com/newyear_r9/",
+    "quote": "令和8年12月31〜令和9年1月1日は夜通し開門／1月1日：00:00～21:00"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "1/1|新世界・通天閣": {
+  "verdict": "open",
+  "summary": "1/1 一般展望台 10:00–20:00（最後入場 19:30）；過年期間票價不同",
+  "evidence": [
+   {
+    "src": "通天閣官網 營業案內",
+    "url": "https://www.tsutenkaku.co.jp/annai/index.html",
+    "quote": "[ 2027年1月1日（金）] 一般展望台 10:00～20:00 (最終入場19:30)"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "12/29|HARBS 神戶クレフィ三宮店": {
+  "verdict": "open",
+  "summary": "12/29 照常 11:00–20:00（年內營業到 12/30）",
+  "evidence": [
+   {
+    "src": "HARBS 官網 關西分店清單（年末年始公告 2026-12-22 指向此頁）",
+    "url": "https://www.harbs.co.jp/shop_kansai/",
+    "quote": "神戸クレフィ三宮店 … OPEN 11:00 CLOSE 20:00 … 年末は１２月３０日（水）まで営業いたします。"
+   }
+  ],
+  "identity": "官網地址 三宮町1-4-3、電話 078-335-1010，跟 Google Maps 一致",
+  "checked": "2026-12-22"
+ },
+ "1/2|よーじや 祇園本店": {
+  "verdict": "likely",
+  "summary": "今年公告未出；去年（2025→26）過年公告裡祇園本店不在變更名單，代表照常營業",
+  "evidence": [
+   {
+    "src": "よーじや官網 去年的年末年始の営業について",
+    "url": "https://www.yojiya.co.jp/archives/3677",
+    "quote": "列出四条河原町店、大丸京都店、伊勢丹店等的變更時間，祇園本店不在名單內"
+   }
+  ],
+  "extra": "12/27 重查今年公告",
+  "checked": "2026-12-22"
+ }
+}
