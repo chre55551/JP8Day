@@ -22,6 +22,8 @@
     info:'<circle cx="12" cy="12" r="9" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2"/><path d="M12 11v6" stroke="#3E3A39" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="7.5" r="1.2" fill="#3E3A39"/>'
   };
   var THERMO='<path d="M10 4a2 2 0 0 1 4 0v9.5a4 4 0 1 1-4 0Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="17" r="2" fill="#F2A497" stroke="#3E3A39" stroke-width="1.5"/><path d="M12 15V8" stroke="#3E3A39" stroke-width="2" stroke-linecap="round"/>';
+  /* 已預約：打勾的月曆 */
+  var BOOK_SVG='<svg viewBox="0 0 24 24" aria-hidden="true">'+CHIP.book+'</svg>';
   /* 待辦類別圖示 */
   var TODO_CAT={ticket:["票券",'<rect x="3" y="7" width="18" height="10" rx="2" fill="#F6D27A" stroke="#3E3A39" stroke-width="2"/><path d="M15 7v10" stroke="#3E3A39" stroke-width="2" stroke-dasharray="2 2"/>'],
     book:["訂位",'<rect x="4" y="5" width="16" height="15" rx="2" fill="#F2A497" stroke="#3E3A39" stroke-width="2"/><path d="M4 10h16M8 3v4M16 3v4" fill="none" stroke="#3E3A39" stroke-width="2" stroke-linecap="round"/>'],
@@ -137,8 +139,8 @@
   }
   function alternatives(day,j){
     var it=day.items[j];
-    /* 必去不能換；最後一站固定是便利商店＋超市，也不換 */
-    if(it.m||/^最後一站/.test(it.n)||(it.k!=="food"&&it.k!=="shop"&&it.k!=="sight"))return null;
+    /* 必去、已預約不能換；最後一站固定是便利商店＋超市，也不換 */
+    if(it.m||it.r||/^最後一站/.test(it.n)||(it.k!=="food"&&it.k!=="shop"&&it.k!=="sight"))return null;
     var a=anchor(day,j);if(!a)return null;
     var today={};day.items.forEach(function(x){if(x.q)today[x.q]=1;});
     var out=[];
@@ -179,6 +181,9 @@
       b.type="button";b.className="tab";b.id="tab-"+i;b.setAttribute("role","tab");
       b.setAttribute("aria-controls","day");
       b.innerHTML='<span class="d">'+esc(day.d)+'</span><span class="w">Day '+(i+1)+'・'+esc(day.w)+'</span>';
+      /* 這天有已預約的店：分頁右上角蓋一個小郵戳 */
+      var nb=day.items.filter(function(it){return it.r;}).length;
+      if(nb){b.classList.add("has-book");b.insertAdjacentHTML("beforeend",'<span class="tab-book" aria-label="已預約 '+nb+' 個">訂'+nb+'</span>');}
       b.addEventListener("click",function(){select(i,true);});
       tabsEl.appendChild(b);
     });
@@ -198,7 +203,12 @@
         '<ol class="where-strip" aria-label="今天的路線">'+day.where.split(/\s*→\s*/).map(function(w){return '<li>'+esc(w)+'</li>';}).join("")+'</ol>'+
         /* 往年氣溫和穿著提示 */
         (day.wx?'<div class="wx"><span class="chip chip-wx"><svg viewBox="0 0 24 24" aria-hidden="true">'+THERMO+'</svg>往年 '+day.wx[0]+'–'+day.wx[1]+'°C</span><span class="wx-tip">'+esc(day.wx[2])+'</span></div>':'')+
-        '<div class="route">'+day.route.map(ttag).join('<span class="arrow">→</span>')+'</div></div>';
+        '<div class="route">'+day.route.map(ttag).join('<span class="arrow">→</span>')+'</div>'+
+        /* 今天已預約的店：點了跳到那張卡片 */
+        (function(){
+          var bk=[];day.items.forEach(function(it,j){if(it.r)bk.push('<li><button type="button" class="bk-go" data-j="'+j+'"><b>'+esc(it.r)+'</b>'+esc(it.n.split(/[：（]/)[0])+'</button></li>');});
+          return bk.length?'<div class="booked-strip"><span class="bk-h">'+BOOK_SVG+'今天已預約</span><ul>'+bk.join("")+'</ul></div>':'';
+        })()+'</div>';
       if(day.notes){
         /* 注意事項預設收起來，第一站不會被擠到螢幕外 */
         h+='<details class="day-notes"><summary>'+NOTE_ICON+'<span>注意事項（'+day.notes.length+'）</span></summary>'+
@@ -209,11 +219,13 @@
         /* 怎麼到這一站：放在兩張卡片中間 */
         if(it.tr)h+='<li class="leg" aria-label="交通"><span></span><div class="leg-in">↓ '+it.tr.map(ttag).join("")+(it.tm?'<span class="leg-tm">'+esc(it.tm)+'</span>':'')+'</div></li>';
         var alt=alternatives(day,j), sw=alt&&swaps[swapKey(day,it)]?pickById(swaps[swapKey(day,it)]):null;
-        var cls="ev k-"+it.k+(it.m?" must":"")+(it.x&&!sw?" tbd":"")+(sw?" swapped":"");
+        var cls="ev k-"+it.k+(it.m?" must":"")+(it.r&&!sw?" booked":"")+(it.x&&!sw?" tbd":"")+(sw?" swapped":"");
         var show=sw?{n:sw.p.n,o:sw.p.d,q:sw.p.q,h:sw.p.h}:it;
         var go=show.q?'<a class="go-btn" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination='+encodeURIComponent(show.q)+'" target="_blank" rel="noopener">導航</a>':'';
         var altBtn=alt&&(alt.list.length||sw)?'<button type="button" class="alt-btn" aria-expanded="false" data-j="'+j+'">附近可換（'+alt.list.length+'）</button>':'';
-        h+='<li class="'+cls+'" style="--i:'+j+'"><span class="tpill'+(it.t?'':' empty')+'">'+esc(it.t)+'</span><div class="card">'+
+        h+='<li class="'+cls+'" id="ev-'+j+'" style="--i:'+j+'"><span class="tpill'+(it.t?'':' empty')+'">'+esc(it.t)+'</span><div class="card">'+
+          /* 已預約：卡片右上角蓋郵戳 */
+          (it.r&&!sw?'<span class="booked-stamp" role="img" aria-label="已預約 '+esc(it.r)+'"><b>已預約</b><i>'+esc(it.r)+'</i></span>':'')+
           '<div class="row1">'+(it.m?'<span class="must-badge">'+STAR+'必去</span>':'')+'<span class="kind">'+(it.x&&!sw?"待安排":KIND[it.k])+'</span>'+(it.u?'<span class="mine-badge">自己加的</span>':'')+(sw?'<span class="swap-badge">已替換</span>':'')+(it.w&&!sw?'<span class="warn">需確認</span>':'')+'</div>'+
           '<div class="ttl">'+esc(show.n)+'</div>'+
           /* 有 b（一句話摘要）的卡片：先顯示摘要和小標籤，完整說明收進「細節」 */
@@ -316,6 +328,8 @@
       (edits.add[day.d]=edits.add[day.d]||[]).push(it);saveEdits();redraw();
     });
     dayEl.addEventListener("click",function(e){
+      var bg=e.target.closest(".bk-go");
+      if(bg){var ev=document.getElementById("ev-"+bg.getAttribute("data-j"));if(ev){window.scrollTo({top:ev.getBoundingClientRect().top+window.scrollY-stickyTop()-tabsEl.offsetHeight-16,behavior:"smooth"});ev.classList.remove("flash");void ev.offsetWidth;ev.classList.add("flash");}return;}
       var d=e.target.closest(".det-btn");
       if(d){var p=document.getElementById(d.getAttribute("aria-controls")),open=p.hidden;p.hidden=!open;d.textContent=open?"收起":"細節";d.setAttribute("aria-expanded",open?"true":"false");return;}
       if(e.target.closest(".edit-toggle")){editing=!editing;dayEl.classList.toggle("editing",editing);redraw();return;}

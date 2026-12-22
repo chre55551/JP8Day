@@ -34,7 +34,7 @@ function overview() {
 
 function dayRow(it) {
   var head = (it.m ? "⭐" : "") + (KIND_EMOJI[it.k] || "");
-  var text = (head ? head + " " : "") + "**" + it.n + "**" + (it.o ? "：" + it.o : "");
+  var text = (head ? head + " " : "") + "**" + it.n + "**" + (it.r ? "（📌已預約 " + it.r + "）" : "") + (it.o ? "：" + it.o : "");
   if (it.w) text += "⚠️";
   if (it.x) text += "（待安排）";
   var u = it.k !== "move" && it.q && PICK_BY_Q[it.q];
