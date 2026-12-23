@@ -226,7 +226,10 @@
         var show=sw?{n:sw.p.n,o:sw.p.d,q:sw.p.q,h:sw.p.h}:it;
         var go=show.q?'<a class="go-btn" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination='+encodeURIComponent(show.q)+'" target="_blank" rel="noopener">導航</a>':'';
         var altBtn=alt&&(alt.list.length||sw)?'<button type="button" class="alt-btn" aria-expanded="false" data-j="'+j+'">附近可換（'+alt.list.length+'）</button>':'';
-        h+='<li class="'+cls+'" id="ev-'+j+'" style="--i:'+j+'"><span class="tpill'+(it.t?'':' empty')+'">'+esc(it.t)+'</span><div class="card">'+
+        /* 代表照片：PHOTOS 用導航搜尋字 q（沒有就用名稱）對照，換成備選時跟著換 */
+        var ph=typeof PHOTOS!=="undefined"&&(PHOTOS[show.q]||PHOTOS[show.n]);
+        h+='<li class="'+cls+(ph?' has-pic':'')+'" id="ev-'+j+'" style="--i:'+j+'"><span class="tpill'+(it.t?'':' empty')+'">'+esc(it.t)+'</span><div class="card">'+
+          (ph?'<img class="ev-pic" src="images/stops/'+esc(ph[0])+'.jpg" alt="" width="640" height="256" loading="lazy" decoding="async">':'')+
           /* 已預約：卡片右上角蓋郵戳 */
           (it.cl&&!sw?'<span class="closed-stamp" role="img" aria-label="當天沒開"><b>沒開</b><i>要替換</i></span>':'')+
           (it.r&&!sw?'<span class="booked-stamp" role="img" aria-label="已預約 '+esc(it.r)+'"><b>已預約</b><i>'+esc(it.r)+'</i></span>':'')+
@@ -238,7 +241,7 @@
           (show.h?'<p class="hours">營業：'+esc(show.h)+'</p>':'')+
           (sw?'<p class="orig">原本：'+esc(it.n)+'<button type="button" class="alt-undo" data-j="'+j+'">換回</button></p>':'')+
           (go||altBtn||(show.b!=null&&show.o)?'<div class="tags">'+(show.b!=null&&show.o?'<button type="button" class="det-btn" aria-expanded="false" aria-controls="det-'+j+'">細節</button>':'')+altBtn+go+'</div>':'')+
-          (show.b!=null&&show.o?'<p class="note det" id="det-'+j+'" hidden>'+esc(show.o)+'</p>':'')+
+          (show.b!=null&&show.o?'<p class="note det" id="det-'+j+'" hidden>'+esc(show.o)+(ph?'<small class="pic-credit">照片：'+(ph[2]?'<a href="'+esc(ph[2])+'" target="_blank" rel="noopener">'+esc(ph[1])+'</a>':esc(ph[1]))+'</small>':'')+'</p>':'')+
           (altBtn?'<div class="alts" id="alts-'+j+'" hidden></div>':'')+
           '<button type="button" class="del-btn" data-j="'+j+'">刪除這站</button></div></li>';
       });

@@ -1,14 +1,15 @@
 /* 離線快取：第一次打開就把整個網站存起來，之後沒網路也能看。
    網頁、CSS、JS 先抓網路的新版（略過瀏覽器的 HTTP 快取，3 秒沒回應就用快取）；字型、圖示直接用快取，背景再更新。
    新增檔案時記得加進 FILES。 */
-var CACHE = "jp8day-v7";
+var CACHE = "jp8day-v8";
 var FILES = [
   "./", "index.html", "prep.html", "css/style.css",
   "js/icons.js", "js/art.js", "js/main.js",
-  "js/data/days.js", "js/data/todos.js", "js/data/plans.js", "js/data/spots.js", "js/data/foods.js", "js/data/ll.js",
+  "js/data/days.js", "js/data/todos.js", "js/data/plans.js", "js/data/spots.js", "js/data/foods.js", "js/data/ll.js", "js/data/photos.js",
   "fonts/huninn-subset.woff2", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png",
-  "images/shop/baton-dor-l.jpg", "images/shop/baton-dor.jpg", "images/shop/caramel-crown-l.jpg", "images/shop/caramel-crown.jpg", "images/shop/grand-calbee-l.jpg", "images/shop/grand-calbee.jpg", "images/shop/kaldi-choco-creams-l.jpg", "images/shop/kaldi-choco-creams.jpg", "images/shop/sugar-butter-tree-l.jpg", "images/shop/sugar-butter-tree.jpg"
+  "images/shop/baton-dor-l.jpg", "images/shop/baton-dor.jpg", "images/shop/caramel-crown-l.jpg", "images/shop/caramel-crown.jpg", "images/shop/grand-calbee-l.jpg", "images/shop/grand-calbee.jpg", "images/shop/kaldi-choco-creams-l.jpg", "images/shop/kaldi-choco-creams.jpg", "images/shop/sugar-butter-tree-l.jpg", "images/shop/sugar-butter-tree.jpg",
+  "images/stops/byodoin.jpg", "images/stops/comme-chinois.jpg", "images/stops/daruma.jpg", "images/stops/donki.jpg", "images/stops/donq.jpg", "images/stops/dotonbori.jpg", "images/stops/fushimi-inari.jpg", "images/stops/gion.jpg", "images/stops/grand-calbee.jpg", "images/stops/green.jpg", "images/stops/hanshin.jpg", "images/stops/harbs.jpg", "images/stops/hoho.jpg", "images/stops/hozenji.jpg", "images/stops/ikuta.jpg", "images/stops/imokin.jpg", "images/stops/jiichiro.jpg", "images/stops/kamo.jpg", "images/stops/katsuoji.jpg", "images/stops/kirimen.jpg", "images/stops/kiyomizu.jpg", "images/stops/kobe-airport.jpg", "images/stops/kuromon.jpg", "images/stops/lawson.jpg", "images/stops/life.jpg", "images/stops/loft.jpg", "images/stops/lucua.jpg", "images/stops/mokphoto.jpg", "images/stops/nakatanidou.jpg", "images/stops/nara.jpg", "images/stops/nintendo-osaka.jpg", "images/stops/nishiki.jpg", "images/stops/orange-street.jpg", "images/stops/pontocho.jpg", "images/stops/shichimiya.jpg", "images/stops/shinsaibashi.jpg", "images/stops/skybldg.jpg", "images/stops/starlux.jpg", "images/stops/sugar-butter-tree.jpg", "images/stops/teamlab.jpg", "images/stops/tenjinbashi.jpg", "images/stops/tenma.jpg", "images/stops/tsutenkaku.jpg", "images/stops/tsuyu.jpg", "images/stops/uji-jinja.jpg", "images/stops/usj-frieren.jpg", "images/stops/usj-hollywood.jpg", "images/stops/usj-hp.jpg", "images/stops/usj-jaws.jpg", "images/stops/usj-minion.jpg", "images/stops/usj-snw-logo.jpg", "images/stops/usj-snw.jpg", "images/stops/usj-yoshi.jpg", "images/stops/usj.jpg", "images/stops/wassia.jpg", "images/stops/yamamasa.jpg", "images/stops/yasaka.jpg", "images/stops/yojiya.jpg"
 ];
 
 self.addEventListener("install", function (e) {

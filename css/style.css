@@ -408,6 +408,13 @@ main > section:nth-of-type(3n)::before{background:var(--take);left:50%;margin-le
 }
 .closed-stamp b{font-weight:normal;font-size:15px;line-height:1.1;letter-spacing:2px}
 .closed-stamp i{font-style:normal;font-size:11px;line-height:1.1}
+/* 代表照片：卡片最上面一條橫幅，像貼在車票上的照片 */
+.ev .card .ev-pic{display:block;width:calc(100% + 26px);max-width:none;height:auto;aspect-ratio:5/2;object-fit:cover;margin:-11px -13px 4px;border-radius:0 var(--r-md) 0 0;border-bottom:var(--line) solid var(--edge);background:var(--paper-2)}
+.ev.closed .card .ev-pic{filter:grayscale(1);opacity:.55}
+.ev.has-pic .booked-stamp,.ev.has-pic .closed-stamp{background:var(--paper);box-shadow:0 1px 3px var(--shadow)}
+.ev.has-pic.booked .row1,.ev.has-pic.booked .ttl,.ev.has-pic.closed .row1,.ev.has-pic.closed .ttl,.ev.has-pic.closed .closed-note{padding-right:0}
+.pic-credit{display:block;margin-top:6px;font-size:11.5px;color:var(--ink-soft)}
+.pic-credit a{color:inherit}
 /* 附近可換：卡片裡展開距離近的備選，選了就換掉這一站（記在這台裝置） */
 .card .hours{font-size:12.5px;color:var(--ink-soft);line-height:1.45}
 .card .orig{font-size:12.5px;color:var(--ink-soft);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
