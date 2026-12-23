@@ -14,6 +14,7 @@ var GIFTS=[
 ];
 
 var TODOS=[
+  {id:"menhika-newyear",cat:"check",due:"2026-12-30",t:"看麺に光を 別邸 IG 的過年公告（1/3 午餐）",when:"店家每週貼下週菜單和公休，過年的預計 12/29 前後貼；1/3 休的話改去心齋橋的本店「麺に光を」",href:"https://www.instagram.com/ramen_menhika02/",hl:"Instagram"},
   {id:"gorichan-story",cat:"check",due:"2027-01-02",t:"1/2 晚上看ごりちゃん本店 IG 限時動態，確認 1/3 早上幾點開",when:"難波店公告 1/2、1/3 只開 9:00–15:00 外帶；本店 7:15 沒開的話，改 1/3 13:40 去難波店外帶。1/3 晚上再看一次，確認 1/4 早上 7:00 本店內用",href:"https://www.instagram.com/onigiri_gorichan_nakazaki/",hl:"Instagram"},
   {id:"nm-resale",cat:"ticket",t:"任天堂博物館：抽籤沒中，等官網釋出的票",when:"參觀日前約兩個月起常上官網看，一釋出幾分鐘就被搶光；拿到票就把 1/4 下午排回去",href:"https://museum-tickets.nintendo.com/en/calendar",hl:"官方網站"},
   {id:"usj",cat:"ticket",t:"環球影城 12/30 門票＋快速通關（已買快速通關）",when:"快速通關：任天堂世界保證入場 9:00–10:00、瑪利歐賽車 9:00–9:30、咚奇剛的瘋狂礦車 9:30–10:00、大白鯊、飛天翼龍。門票如果還沒買也要買好",links:[{href:"https://www.kkday.com/zh-tw/product/18618-universal-studios-japan-express-pass-osaka",hl:"KKday"},{href:"https://www.klook.com/zh-TW/activity/3407-universal-studios-japan-express-pass-osaka/",hl:"Klook"},{href:"https://www.usj.co.jp/web/zh/tw/tickets/lineup/expresspass",hl:"官方網站"}]},
