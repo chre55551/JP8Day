@@ -96,16 +96,21 @@
   "checked": "2026-12-22"
  },
  "12/31|治一郎 GRAND FRONT 大阪店：布丁當飯後甜點": {
-  "verdict": "likely",
-  "summary": "官網公告：直營店照所在商場時間，要看 GRAND FRONT 大阪 12/31 營業時間",
+  "verdict": "open",
+  "summary": "GRAND FRONT 12/31 全館 18:00 關（ショップ 11:00 開，南館 B1 ウメキタセラー 10:00 開）；治一郎沒列在「營業時間不同的店」，13:50 去沒問題。1/1 全館休",
   "evidence": [
    {
     "src": "治一郎官網 年末年始營業公告（2026-12-14）",
     "url": "https://jiichiro.com/news/2026/12/14/3350/",
     "quote": "■その他の直営店 各商業施設に準じます。"
+   },
+   {
+    "src": "GRAND FRONT 大阪 年末年始營業時間公告 PDF（2026-12-21）",
+    "url": "https://www.grandfront-osaka.jp/files/20261221/6c32139516f445cfadb738158946bc624eb3c160.pdf",
+    "quote": "2026 12/31(THU) 18:00 Close／ショップ 11:00〜18:00／ウメキタセラー 10:00〜18:00／2027 1/1 全館休館"
    }
   ],
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "12/31|阪神梅田本店 B1：買伴手禮": {
   "verdict": "open",
@@ -204,5 +209,534 @@
   ],
   "extra": "12/27 重查今年公告",
   "checked": "2026-12-22"
+ },
+ "12/31|阪急梅田本店 B1 Grand Calbee": {
+  "verdict": "open",
+  "summary": "12/31 阪急 B1 營業 9:30–18:00（提早關門，不是平常的 20:00）；1/1、1/2 全館休業",
+  "evidence": [
+   {
+    "src": "阪急うめだ本店 官網 營業時間頁",
+    "url": "https://www.hankyu-dept.co.jp/honten/map/",
+    "quote": "《地下2階・地下1階》12月31日（木）午前9時30分～午後6時／1月1日（金･祝）、2日（土）は全館休業"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "12/31|Sugar Butter Tree＋BATON d'OR（阪急 B1）": {
+  "verdict": "open",
+  "summary": "12/31 阪急 B1 營業 9:30–18:00（提早關門，不是平常的 20:00）；1/1、1/2 全館休業",
+  "evidence": [
+   {
+    "src": "阪急うめだ本店 官網 營業時間頁",
+    "url": "https://www.hankyu-dept.co.jp/honten/map/",
+    "quote": "《地下2階・地下1階》12月31日（木）午前9時30分～午後6時／1月1日（金･祝）、2日（土）は全館休業"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "12/29|Comme Chinois：馬鈴薯麵包、可頌": {
+  "verdict": "likely",
+  "summary": "官網營業時間 8:30–18:00（行程寫 8:00 開，13:55 去不受影響）；週三休，12/29 週二沒有年末休業公告",
+  "evidence": [
+   {
+    "src": "Comme Chinois 官網 お知らせ",
+    "url": "https://www.comme-chinois.com/news/196/",
+    "quote": "開店時間 8：30 閉店時間 18：00 とさせて頂きます。"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/2|七味家本舖 清水本店": {
+  "verdict": "likely",
+  "summary": "官網 12 月公告沒有年末年始休業；清水寺參道的老店，過年照常營業的機率高",
+  "evidence": [
+   {
+    "src": "七味家本舗 官網 お知らせ（看到 2026-12-18 為止）",
+    "url": "https://www.shichimiya.co.jp/news",
+    "quote": "沒有休業公告；11/10 的公告只說 11/21–11/30 延長到 20:30"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "12/31|大丸梅田 13F：Nintendo OSAKA＋哈利波特＋帕恰狗": {
+  "verdict": "open",
+  "summary": "Nintendo OSAKA 跟 ルクア サウス（原大丸梅田那棟）的營業時間；LUCUA 公告 12/31 全館 18:00 關、1/1 休、1/2 只有ルクア サウス休。14:30 去沒問題。注意：任天堂官網地址現在寫「ルクア サウス13F」，行程標題的「大丸梅田」已經改名",
+  "evidence": [
+   {
+    "src": "任天堂官網 Nintendo OSAKA",
+    "url": "https://www.nintendo.com/jp/officialstore/index.html",
+    "quote": "〒530-8373 大阪府大阪市北区梅田3-1-1 ルクア サウス13F／Nintendo OSAKAはルクア サウス…の営業日に準じています。"
+   },
+   {
+    "src": "LUCUA 官網 年末年始の営業について",
+    "url": "https://www.lucua.jp/information/",
+    "quote": "12月31日（木）：全館 18:00閉店／1月2日（土）：ルクア サウスのみ休館"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/2|teamLab Biovortex Kyoto（數位藝術美術館）": {
+  "verdict": "open",
+  "summary": "9:00–21:00（最後入館 19:30）；休館日只列 12/15、1/19、2/9，1/2 有開",
+  "evidence": [
+   {
+    "src": "teamLab 官網",
+    "url": "https://www.teamlab.art/jp/e/kyoto/",
+    "quote": "9:00 - 21:00 (最終入館 19:30)／休み 12.15(火) 1.19(火) 2.9(火)"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/1|串カツだるま 新世界總本店": {
+  "verdict": "likely",
+  "summary": "官網：土日祝 10:30–22:30、年中無休；元旦沒有另外公告，11:30 去應該有開（排隊會很長）",
+  "evidence": [
+   {
+    "src": "だるま官網 新世界総本店",
+    "url": "https://www.kushikatu-daruma.com/location/shinsekai",
+    "quote": "土・日・祝 10：30～22：30／定休日 年中無休"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/1|唐吉訶德梅田本店": {
+  "verdict": "open",
+  "summary": "24 小時營業，沒有年末年始休業公告；1/1 中午 12:00 開賣福袋，人會很多",
+  "evidence": [
+   {
+    "src": "ドン・キホーテ 梅田本店 官網店舗頁",
+    "url": "https://www.donki.com/store/shop_detail.php?shop_id=275",
+    "quote": "営業時間 24時間営業"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/4|唐吉訶德梅田本店：最後補貨": {
+  "verdict": "open",
+  "summary": "24 小時營業，沒有年末年始休業公告；1/1 中午 12:00 開賣福袋，人會很多",
+  "evidence": [
+   {
+    "src": "ドン・キホーテ 梅田本店 官網店舗頁",
+    "url": "https://www.donki.com/store/shop_detail.php?shop_id=275",
+    "quote": "営業時間 24時間営業"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/4|HOHO HOJICHA 焙茶専門店 宇治本店：買焙茶粉": {
+  "verdict": "likely",
+  "summary": "官網寫宇治本店 10:00–18:00《無休》，沒有過年公告；10:15 去應該有開",
+  "evidence": [
+   {
+    "src": "HOHO HOJICHA 官網",
+    "url": "https://www.hohohojicha.com/",
+    "quote": "​営業時間 10:00~18:00 《無休》（宇治本店）"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/4|宇治神社（兔子神社）": {
+  "verdict": "open",
+  "summary": "神社境內隨時可進；正月期間授與所照常（官網 11 月公告有新年初祈祷），12:30 去沒問題",
+  "evidence": [
+   {
+    "src": "宇治神社官網",
+    "url": "https://uji-jinja.com/",
+    "quote": "令和8年11月 初祈祷（卯の刻祈祷）のご案内"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "12/31|天滿市場（ぷららてんま）：逛市場＋買水果": {
+  "verdict": "open",
+  "summary": "12/28–12/31 是「歳末大売出し」，除夕照常營業（平常 8:00–19:30）；9:00 去最熱鬧",
+  "evidence": [
+   {
+    "src": "ぷららてんま官網 What's New",
+    "url": "https://pulalatenma.com/",
+    "quote": "プロマート歳末大売出し 12月28日（日）～12月31日（水）開催します！（去年公告；每年都辦）"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "12/29|生田神社：參拜＋水占卜": {
+  "verdict": "open",
+  "summary": "平日 7:00 開門，Google 寫 16:30 關（行程寫 17:00）；12/29 不在正月特別時間內，12:40 去沒問題",
+  "evidence": [
+   {
+    "src": "Google Maps",
+    "url": "https://ikutajinja.or.jp/",
+    "quote": "火曜日、7時00分～16時30分"
+   },
+   {
+    "src": "生田神社 お正月のご案内",
+    "url": "https://ikutajinja.or.jp/newyear",
+    "quote": "開閉門時間 1月1日〜1月3日（予定）只改 1/1–1/3"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/4|丸久小山園 本社工場・本店：一早排隊買抹茶": {
+  "verdict": "closed",
+  "summary": "本店 12/30–1/4 年末年始休業，1/5 才開；西洞院店也同期間休業。京都市內只剩 JR 京都伊勢丹店（1/1 休，12/31、1/2、1/3 18:00 關，抹茶要完全預約）、京都高島屋店（1/1–1/2 休，12/26–1/5 停賣抹茶）",
+  "evidence": [
+   {
+    "src": "丸久小山園官網 年末年始休業のお知らせ（2026-12-02）",
+    "url": "https://www.marukyu-koyamaen.co.jp/information/news-3914/",
+    "quote": "令和八年（2026）12月30日（水）より 令和九年（2027）1月4日（月）まで、年末年始休業（本店、槇島工場売店）"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/4|中華そば 桐麺 梅田店：晚餐": {
+  "verdict": "likely",
+  "summary": "Google 11:00–23:00；1/4 是週一，本店 X、LINKS UMEDA 都還沒公告年末年始營業時間（LINKS 只公告停車費）。19:40 去應該有開，12/27 再確認一次",
+  "evidence": [
+   {
+    "src": "Google Maps",
+    "url": "https://kirimenjapan.com/",
+    "quote": "11時00分～23時00分（LINKS UMEDA B1F）"
+   },
+   {
+    "src": "LINKS UMEDA 官網首頁（2026-12-23）",
+    "url": "https://links-umeda.jp/",
+    "quote": "只有「2026-2027年 年末年始期間中の駐車場料金」公告，沒有休館公告"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "12/31|梅田藍天大廈空中庭園": {
+  "verdict": "open",
+  "summary": "9:30–22:30（最後入場 22:00）；「特別營業日與休館日」清單沒有 12/31，除夕照常營業。1/1 早上另有初日出特別場（限 250 人，WEB 票）",
+  "evidence": [
+   {
+    "src": "空中庭園官網 營業時間・票價",
+    "url": "https://www.skybldg.co.jp/observatory/information/",
+    "quote": "9:30〜22:30(最終入場22:00)；營業時間短縮只列 11/8、4/18"
+   },
+   {
+    "src": "梅田スカイビル NEWS（2026-12-11）",
+    "url": "https://www.skybldg.co.jp/new/",
+    "quote": "限定250名。地上173mの絶景で迎える2027年の初日の出。"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/3|黑門市場": {
+  "verdict": "likely",
+  "summary": "市場有開，但 1/3 是週日又在年初：官網店家列表有不少寫「1/1–1/4」「1/1–1/5」休、週日休的，大部分寫年中無休或只休元旦。會比平常少店，14:00 去不少店也接近收攤（很多 17:00 關）",
+  "evidence": [
+   {
+    "src": "黒門市場官網 店家列表",
+    "url": "https://kuromon.com/jp/",
+    "quote": "定休日 年中無休 1/1～1/5（鮪匠）／年中無休 元旦のみ（八十島）／日 祝 1/1‐1/4（鮮魚店）"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/2|錦市場：飯後邊走邊吃": {
+  "verdict": "unknown",
+  "summary": "商店街官網沒有年末年始公告，各店休假自己定；1/2 週六會有部分店休（往年不少店 1/1–1/3 或到 1/4 休）。不影響行程（只是邊走邊吃），出發前看現場",
+  "evidence": [
+   {
+    "src": "京都錦市場商店街官網",
+    "url": "https://www.kyoto-nishiki.or.jp/",
+    "quote": "沒有年末年始休業公告；「営業時間や定休日が変更になっている場合がございます」"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "12/29|DONQ 三宮店：買麵包": {
+  "verdict": "likely",
+  "summary": "Google 8:30–20:00；三宮町的路面旗艦店，官網店舖頁沒有休業公告，12/29 週二應照常。卡片「營業時間待查」可改成 8:30–20:00",
+  "evidence": [
+   {
+    "src": "Google Maps",
+    "url": "https://donq.co.jp/shop/kinki/",
+    "quote": "8時00分30分～20時00分（ドンク 三宮店，三宮町2丁目9番6号）"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/3|中谷堂": {
+  "verdict": "likely",
+  "summary": "Google：10:00–18:00、週二休（行程寫 19:00 關，實際 18:00）；1/3 週日、沒有標特殊營業時間。官網說休假在 IG 公告（沒登入看不到）",
+  "evidence": [
+   {
+    "src": "Google Maps（Chrome）",
+    "url": "https://www.google.com/maps/place/%E4%B8%AD%E8%B0%B7%E5%A0%82/@34.681943,135.8288995,17z",
+    "quote": "星期日、10:00 到 18:00／星期二、休息"
+   },
+   {
+    "src": "中谷堂官網",
+    "url": "https://nakatanidou.jp/news/",
+    "quote": "定休日のお知らせ：インスタグラムで公開しています"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/2|肉のおだきち 伏見稲荷本店：整隻生蝦壓的蝦餅": {
+  "verdict": "likely",
+  "summary": "Google：每天 10:00–20:30（行程寫 11:00–19:00），沒有標特殊營業時間；伏見稻荷參道的店過年是旺季，17:15 去應該有開",
+  "evidence": [
+   {
+    "src": "Google Maps（Chrome）",
+    "url": "https://www.google.com/maps/search/肉のおだきち+伏見稲荷本店",
+    "quote": "星期六、10:00 到 20:30"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/4|お菓子のワキモト：買煎餅": {
+  "verdict": "likely",
+  "summary": "Google：9:00–18:00、週日休；1/4 週一，沒有標特殊營業時間。小店、沒有官網，過年有沒有休查不到",
+  "evidence": [
+   {
+    "src": "Google Maps（Chrome）",
+    "url": "https://www.google.com/maps/search/お菓子のワキモト+宇治",
+    "quote": "星期一、09:00 到 18:00／星期日、休息"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/3|LiLo Coffee Roasters（順路可去）": {
+  "verdict": "likely",
+  "summary": "Google：每天 11:00–23:00，沒有標特殊營業時間；15:25 去應該有開",
+  "evidence": [
+   {
+    "src": "Google Maps（Chrome）",
+    "url": "https://www.google.com/maps/search/LiLo+Coffee+Roasters+心斎橋",
+    "quote": "星期日、11:00 到 23:00"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/1|勝尾寺：勝運達摩": {
+  "verdict": "likely",
+  "summary": "Google：平日 8:00–17:00（週六到 18:00），沒有標元旦特殊時間；寺院元旦照常開、通常還會延長。官網連不上（國外連線逾時）。14:20 到，16:30 前要逛完",
+  "evidence": [
+   {
+    "src": "Google Maps（Chrome）",
+    "url": "https://www.google.com/maps/search/勝尾寺",
+    "quote": "星期五、08:00 到 17:00"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "12/29|神戶牛燒肉 WASSIA": {
+  "verdict": "open",
+  "summary": "已預約 14:30，店家接受預約代表當天有開",
+  "evidence": [
+   {
+    "src": "使用者已完成預約",
+    "url": "https://kobebeef-wassia.foodre.jp/",
+    "quote": "預約 14:30"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "12/29|ReX HAIR INTERNATIONAL 做頭髮": {
+  "verdict": "open",
+  "summary": "已預約 17:30，店家接受預約代表當天有開",
+  "evidence": [
+   {
+    "src": "使用者已完成預約",
+    "url": "https://hairbook.jp/salons/42796/?utm_source=google&utm_medium=business+profile&utm_campaign=website",
+    "quote": "預約 17:30"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "12/29|自然とお肉 green：招牌親子丼晚餐": {
+  "verdict": "open",
+  "summary": "已預約 21:00，店家接受預約代表當天有開",
+  "evidence": [
+   {
+    "src": "使用者已完成預約",
+    "url": "https://www.kabuwake.com/business/green",
+    "quote": "預約 21:00"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "12/31|出門吃早餐": {
+  "verdict": "open",
+  "summary": "天神橋筋商店街是公共街道，24 小時可走；早餐店還沒指定",
+  "evidence": [
+   {
+    "src": "公共場所／常識判斷",
+    "url": "https://www.tenjin123.com/",
+    "quote": "天神橋筋商店街是公共街道，24 小時可走；早餐店還沒指定"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "12/31|回飯店休息，換上保暖衣物": {
+  "verdict": "open",
+  "summary": "自己的住宿",
+  "evidence": [
+   {
+    "src": "公共場所／常識判斷",
+    "url": "https://apartmenthotel11.com/",
+    "quote": "自己的住宿"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/2|清水寺": {
+  "verdict": "open",
+  "summary": "官網 6:00–18:00，正月照常開（元旦到 1/7 本堂舉行修正会）；6:15 到沒問題",
+  "evidence": [
+   {
+    "src": "公共場所／常識判斷",
+    "url": "https://www.kiyomizudera.or.jp/",
+    "quote": "官網 6:00–18:00，正月照常開（元旦到 1/7 本堂舉行修正会）；6:15 到沒問題"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/2|三年坂 → 二年坂 → 八坂庚申堂 → 八坂塔": {
+  "verdict": "open",
+  "summary": "街道隨時可走；注意八坂塔（法観寺）內部只有週六日 10:00–15:00 開，7:30 經過只能看外觀",
+  "evidence": [
+   {
+    "src": "公共場所／常識判斷",
+    "url": "",
+    "quote": "街道隨時可走；注意八坂塔（法観寺）內部只有週六日 10:00–15:00 開，7:30 經過只能看外觀"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/2|花見小路 → 祇園白川・巽橋": {
+  "verdict": "open",
+  "summary": "公共街道，隨時可走",
+  "evidence": [
+   {
+    "src": "公共場所／常識判斷",
+    "url": "https://www.okeihan.net/navi/bridge/bridge04.php",
+    "quote": "公共街道，隨時可走"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/2|晚餐：四條・先斗町一帶": {
+  "verdict": "unknown",
+  "summary": "還沒選店（x 待安排），選定後再查",
+  "evidence": [
+   {
+    "src": "公共場所／常識判斷",
+    "url": "",
+    "quote": "還沒選店（x 待安排），選定後再查"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/2|鴨川夜散步 → 回梅田": {
+  "verdict": "open",
+  "summary": "公共場所，隨時可走",
+  "evidence": [
+   {
+    "src": "公共場所／常識判斷",
+    "url": "",
+    "quote": "公共場所，隨時可走"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/3|興福寺 → 奈良公園餵鹿": {
+  "verdict": "open",
+  "summary": "公園 24 小時；鹿仙貝攤販白天都有",
+  "evidence": [
+   {
+    "src": "公共場所／常識判斷",
+    "url": "https://www3.pref.nara.jp/park/",
+    "quote": "公園 24 小時；鹿仙貝攤販白天都有"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/3|法善寺橫丁": {
+  "verdict": "open",
+  "summary": "公共巷弄，隨時可走（法善寺不關門）",
+  "evidence": [
+   {
+    "src": "公共場所／常識判斷",
+    "url": "",
+    "quote": "公共巷弄，隨時可走（法善寺不關門）"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/3|橘通（堀江）": {
+  "verdict": "open",
+  "summary": "公共街道；個別小店 1/3 可能部分休",
+  "evidence": [
+   {
+    "src": "公共場所／常識判斷",
+    "url": "https://osaka-info.jp/spot/tachibana-dori-orange-street/",
+    "quote": "公共街道；個別小店 1/3 可能部分休"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/3|MOK PHOTO：拍兩人合照": {
+  "verdict": "open",
+  "summary": "已預約 16:00，店家接受預約代表當天有開",
+  "evidence": [
+   {
+    "src": "使用者已完成預約",
+    "url": "https://mokphoto.jp/",
+    "quote": "預約 16:00"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/3|道頓堀": {
+  "verdict": "open",
+  "summary": "公共場所，隨時可走",
+  "evidence": [
+   {
+    "src": "公共場所／常識判斷",
+    "url": "https://www.glico.com/jp/health/contents/glicosign/",
+    "quote": "公共場所，隨時可走"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/3|法善寺 山かづ：鰻魚飯晚餐": {
+  "verdict": "open",
+  "summary": "已預約 18:00，店家接受預約代表當天有開",
+  "evidence": [
+   {
+    "src": "使用者已完成預約",
+    "url": "https://www.tablecheck.com/shops/hozenji-yamakazu/reserve?utm_source=google",
+    "quote": "預約 18:00"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/4|宇治橋 → 平等院表參道": {
+  "verdict": "open",
+  "summary": "公共街道；表參道店家 1/4 大部分有開（年初是參拜旺季），個別店不保證",
+  "evidence": [
+   {
+    "src": "公共場所／常識判斷",
+    "url": "https://b-omotesando.com/list.html",
+    "quote": "公共街道；表參道店家 1/4 大部分有開（年初是參拜旺季），個別店不保證"
+   }
+  ],
+  "checked": "2026-12-23"
+ },
+ "1/3|心齋橋筋商店街 → 唐吉訶德道頓堀店": {
+  "verdict": "open",
+  "summary": "唐吉訶德道頓堀店 24 小時營業（官網只公告 11/5 盤點提早關）；商店街是公共街道",
+  "evidence": [
+   {
+    "src": "ドン・キホーテ 道頓堀店 官網",
+    "url": "https://www.donki.com/store/shop_detail.php?shop_id=110",
+    "quote": "棚卸の為、11月5日の営業は25:00まで（唯一的時間異動公告）"
+   }
+  ],
+  "checked": "2026-12-23"
  }
 }
