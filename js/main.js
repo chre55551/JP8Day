@@ -139,8 +139,8 @@
   }
   function alternatives(day,j){
     var it=day.items[j];
-    /* 必去、已預約不能換；最後一站固定是便利商店＋超市，也不換 */
-    if(it.m||it.r||/^最後一站/.test(it.n)||(it.k!=="food"&&it.k!=="shop"&&it.k!=="sight"))return null;
+    /* 必去（當天沒開的除外）、已預約不能換；最後一站固定是便利商店＋超市，也不換 */
+    if((it.m&&!it.cl)||it.r||/^最後一站/.test(it.n)||(it.k!=="food"&&it.k!=="shop"&&it.k!=="sight"))return null;
     var a=anchor(day,j);if(!a)return null;
     var today={};day.items.forEach(function(x){if(x.q)today[x.q]=1;});
     var out=[];
@@ -184,6 +184,9 @@
       /* 這天有已預約的店：分頁右上角蓋一個小郵戳 */
       var nb=day.items.filter(function(it){return it.r;}).length;
       if(nb){b.classList.add("has-book");b.insertAdjacentHTML("beforeend",'<span class="tab-book" aria-label="已預約 '+nb+' 個">訂'+nb+'</span>');}
+      /* 這天有當天沒開、要替換的站：分頁標「休N」 */
+      var nc=day.items.filter(function(it){return it.cl;}).length;
+      if(nc)b.insertAdjacentHTML("beforeend",'<span class="tab-closed" aria-label="'+nc+' 站當天沒開">休'+nc+'</span>');
       b.addEventListener("click",function(){select(i,true);});
       tabsEl.appendChild(b);
     });
@@ -219,15 +222,17 @@
         /* 怎麼到這一站：放在兩張卡片中間 */
         if(it.tr)h+='<li class="leg" aria-label="交通"><span></span><div class="leg-in">↓ '+it.tr.map(ttag).join("")+(it.tm?'<span class="leg-tm">'+esc(it.tm)+'</span>':'')+'</div></li>';
         var alt=alternatives(day,j), sw=alt&&swaps[swapKey(day,it)]?pickById(swaps[swapKey(day,it)]):null;
-        var cls="ev k-"+it.k+(it.m?" must":"")+(it.r&&!sw?" booked":"")+(it.x&&!sw?" tbd":"")+(sw?" swapped":"");
+        var cls="ev k-"+it.k+(it.m?" must":"")+(it.r&&!sw?" booked":"")+(it.x&&!sw?" tbd":"")+(it.cl&&!sw?" closed":"")+(sw?" swapped":"");
         var show=sw?{n:sw.p.n,o:sw.p.d,q:sw.p.q,h:sw.p.h}:it;
         var go=show.q?'<a class="go-btn" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination='+encodeURIComponent(show.q)+'" target="_blank" rel="noopener">導航</a>':'';
         var altBtn=alt&&(alt.list.length||sw)?'<button type="button" class="alt-btn" aria-expanded="false" data-j="'+j+'">附近可換（'+alt.list.length+'）</button>':'';
         h+='<li class="'+cls+'" id="ev-'+j+'" style="--i:'+j+'"><span class="tpill'+(it.t?'':' empty')+'">'+esc(it.t)+'</span><div class="card">'+
           /* 已預約：卡片右上角蓋郵戳 */
+          (it.cl&&!sw?'<span class="closed-stamp" role="img" aria-label="當天沒開"><b>沒開</b><i>要替換</i></span>':'')+
           (it.r&&!sw?'<span class="booked-stamp" role="img" aria-label="已預約 '+esc(it.r)+'"><b>已預約</b><i>'+esc(it.r)+'</i></span>':'')+
-          '<div class="row1">'+(it.m?'<span class="must-badge">'+STAR+'必去</span>':'')+'<span class="kind">'+(it.x&&!sw?"待安排":KIND[it.k])+'</span>'+(it.u?'<span class="mine-badge">自己加的</span>':'')+(sw?'<span class="swap-badge">已替換</span>':'')+(it.w&&!sw?'<span class="warn">需確認</span>':'')+'</div>'+
+          '<div class="row1">'+(it.m?'<span class="must-badge">'+STAR+'必去</span>':'')+'<span class="kind">'+(it.x&&!sw?"待安排":KIND[it.k])+'</span>'+(it.u?'<span class="mine-badge">自己加的</span>':'')+(sw?'<span class="swap-badge">已替換</span>':'')+(it.cl&&!sw?'<span class="closed-badge">當天沒開</span>':it.w&&!sw?'<span class="warn">需確認</span>':'')+'</div>'+
           '<div class="ttl">'+esc(show.n)+'</div>'+
+          (it.cl&&!sw?'<p class="closed-note">'+esc(it.cl)+'</p>':'')+
           /* 有 b（一句話摘要）的卡片：先顯示摘要和小標籤，完整說明收進「細節」 */
           (show.b!=null?(show.b?'<p class="brief">'+esc(show.b)+'</p>':'')+(show.c?chips(show.c):''):(show.o?'<p class="note clamp">'+esc(show.o)+'</p>':''))+
           (show.h?'<p class="hours">營業：'+esc(show.h)+'</p>':'')+
