@@ -241,7 +241,7 @@
           (show.h?'<p class="hours">營業：'+esc(show.h)+'</p>':'')+
           (sw?'<p class="orig">原本：'+esc(it.n)+'<button type="button" class="alt-undo" data-j="'+j+'">換回</button></p>':'')+
           (go||altBtn||(show.b!=null&&show.o)?'<div class="tags">'+(show.b!=null&&show.o?'<button type="button" class="det-btn" aria-expanded="false" aria-controls="det-'+j+'">細節</button>':'')+altBtn+go+'</div>':'')+
-          (show.b!=null&&show.o?'<p class="note det" id="det-'+j+'" hidden>'+esc(show.o)+(ph?'<small class="pic-credit">照片：'+(ph[2]?'<a href="'+esc(ph[2])+'" target="_blank" rel="noopener">'+esc(ph[1])+'</a>':esc(ph[1]))+'</small>':'')+'</p>':'')+
+          (show.b!=null&&show.o?'<p class="note det" id="det-'+j+'" hidden>'+esc(show.o)+(it.cls&&!it.cl&&!sw?' <a class="closed-src" href="'+esc(it.cls)+'" target="_blank" rel="noopener">營業資料來源 ↗</a>':'')+(ph?'<small class="pic-credit">照片：'+(ph[2]?'<a href="'+esc(ph[2])+'" target="_blank" rel="noopener">'+esc(ph[1])+'</a>':esc(ph[1]))+'</small>':'')+'</p>':'')+
           (altBtn?'<div class="alts" id="alts-'+j+'" hidden></div>':'')+
           '<button type="button" class="del-btn" data-j="'+j+'">刪除這站</button></div></li>';
       });
