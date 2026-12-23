@@ -61,6 +61,7 @@ var PHOTOS={
   "おにぎり ごりちゃん 中崎町本店":["gorichan", "店家提供（Google 地圖）", "https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E3%81%AB%E3%81%8E%E3%82%8A%20%E3%81%94%E3%82%8A%E3%81%A1%E3%82%83%E3%82%93%20%E4%B8%AD%E5%B4%8E%E7%94%BA%E6%9C%AC%E5%BA%97"],
   "麺に光を 別邸":["menhika", "店家 IG @ramen_menhika02", "https://www.instagram.com/ramen_menhika02/"],
   "すき家 曽根崎東店":["sukiya-wagyu", "官方網站（すき家新聞稿）", "https://www.sukiya.jp/news/Press_sukiya_20261215_shimohuriwagyu.pdf"],
+  "祇園ダックライス":["gion-duck", "官方網站", "https://www.menroku.com/gionduckrice/"],
   "LiLo Coffee Roasters":["lilo", "店家提供（Google 地圖）", "https://www.google.com/maps/search/?api=1&query=LiLo%20Coffee%20Roasters"],
   "法善寺 山かづ":["yamakazu", "店家 IG @hozenji_yamakazu", "https://www.instagram.com/hozenji_yamakazu/"],
   "お菓子のワキモト 宇治":["wakimoto", "店家提供（Google 地圖）", "https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E8%8F%93%E5%AD%90%E3%81%AE%E3%83%AF%E3%82%AD%E3%83%A2%E3%83%88%20%E5%AE%87%E6%B2%BB"],
