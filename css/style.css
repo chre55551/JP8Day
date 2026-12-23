@@ -409,7 +409,9 @@ main > section:nth-of-type(3n)::before{background:var(--take);left:50%;margin-le
 .closed-stamp b{font-weight:normal;font-size:15px;line-height:1.1;letter-spacing:2px}
 .closed-stamp i{font-style:normal;font-size:11px;line-height:1.1}
 /* 代表照片：卡片最上面一條橫幅，像貼在車票上的照片 */
-.ev .card .ev-pic{display:block;width:calc(100% + 26px);max-width:none;height:auto;aspect-ratio:5/2;object-fit:cover;margin:-11px -13px 4px;border-radius:0 var(--r-md) 0 0;border-bottom:var(--line) solid var(--edge);background:var(--paper-2)}
+/* 代表照片：像貼在手帳上的照片，四周留卡片白邊、細框圓角；照片 16:9，手繪插圖 5:2 */
+.ev .card .ev-pic{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:0 0 9px;border-radius:var(--r-sm,6px);border:var(--line) solid var(--edge);background:var(--paper-2)}
+.ev .card .ev-pic.is-art{aspect-ratio:5/2}
 .ev.closed .card .ev-pic{filter:grayscale(1);opacity:.55}
 .ev.has-pic .booked-stamp,.ev.has-pic .closed-stamp{background:var(--paper);box-shadow:0 1px 3px var(--shadow)}
 .ev.has-pic.booked .row1,.ev.has-pic.booked .ttl,.ev.has-pic.closed .row1,.ev.has-pic.closed .ttl,.ev.has-pic.closed .closed-note{padding-right:0}

@@ -229,7 +229,7 @@
         /* 代表照片：先找「日期|站名」專屬的（每天不同的插圖，交通站也可以有），再用導航搜尋字 q（沒有就用名稱）對照，換成備選時跟著換；交通、休息沒有專屬圖就不放 */
         var ph=typeof PHOTOS!=="undefined"&&((!sw&&PHOTOS[day.d+"|"+it.n])||(it.k!=="move"&&it.k!=="rest"&&(PHOTOS[show.q]||PHOTOS[show.n])));
         h+='<li class="'+cls+(ph?' has-pic':'')+'" id="ev-'+j+'" style="--i:'+j+'"><span class="tpill'+(it.t?'':' empty')+'">'+esc(it.t)+'</span><div class="card">'+
-          (ph?'<img class="ev-pic" src="images/stops/'+esc(/\./.test(ph[0])?ph[0]:ph[0]+'.jpg')+'" alt="" width="640" height="256" loading="lazy" decoding="async">':'')+
+          (ph?'<img class="ev-pic'+(/\.svg$/.test(ph[0])?' is-art" width="640" height="256"':'" width="640" height="360"')+' src="images/stops/'+esc(/\./.test(ph[0])?ph[0]:ph[0]+'.jpg')+'" alt="" loading="lazy" decoding="async">':'')+
           /* 已預約：卡片右上角蓋郵戳 */
           (it.cl&&!sw?'<span class="closed-stamp" role="img" aria-label="當天沒開"><b>沒開</b><i>要替換</i></span>':'')+
           (it.r&&!sw?'<span class="booked-stamp" role="img" aria-label="已預約 '+esc(it.r)+'"><b>已預約</b><i>'+esc(it.r)+'</i></span>':'')+
