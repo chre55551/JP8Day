@@ -2,6 +2,6 @@
 var fs = require("fs"), path = require("path");
 module.exports = function () {
   var dir = path.join(__dirname, "..", "js", "data"), src = "";
-  ["days", "todos", "plans", "spots", "foods", "ll"].forEach(function (f) { src += fs.readFileSync(path.join(dir, f + ".js"), "utf8") + "\n"; });
+  ["days", "todos", "plans", "spots", "foods", "ll", "photos"].forEach(function (f) { src += fs.readFileSync(path.join(dir, f + ".js"), "utf8") + "\n"; });
   return new Function(src + "return {DAYS:DAYS,TODOS:TODOS,GIFTS:GIFTS,PLANS:PLANS,SPOTS:SPOTS,FOODS:FOODS,SHOPS:SHOPS,LL:LL};")();
 };

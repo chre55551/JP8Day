@@ -46,7 +46,6 @@ var PHOTOS={
   "平等院表参道":["byodoin", "Tomio344456／CC0（Wikimedia Commons）", "https://commons.wikimedia.org/wiki/File:Phoenix_Hall_in_Byodo-in_Temple,_Ujirenge_Uji_city_2026.jpg"],
   "肉のおだきち 伏見稲荷本店":["fushimi-inari", "Basile Morin／CC BY-SA 4.0（Wikimedia Commons）", "https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg"],
   "よーじや 祇園本店":["yojiya", "Laika ac from UK／CC BY-SA 2.0（Wikimedia Commons）", "https://commons.wikimedia.org/wiki/File:Yojiya_Cafe_Gion_(24915305226).jpg"],
-  "神戸空港":["kobe-airport", "KishujiRapid／CC BY-SA 4.0（Wikimedia Commons）", "https://commons.wikimedia.org/wiki/File:Kobe_Airport_Sea_Access_Terminal_20160521.jpg"],
   "一進園先開 App 領芙莉蓮 e 整理券":["usj", "Leeyj0401／CC BY-SA 4.0（Wikimedia Commons）", "https://commons.wikimedia.org/wiki/File:Universal_Studios_in_Japan.jpg"],
   "哈利波特禁忌之旅＋逛活米村":["usj-hp", "Warner Bros.／Public domain（Wikimedia Commons）", "https://commons.wikimedia.org/wiki/File:Wizarding_World_of_Harry_Potter_logo.png"],
   "超級任天堂世界（快速通關保證入場 9:00–10:00）：瑪利歐賽車～庫巴的挑戰書～":["usj-snw", "高砂の浦／CC0（Wikimedia Commons）", "https://commons.wikimedia.org/wiki/File:Yoshi%27s_Adventure_Super_Nintendo_World.jpg"],
@@ -67,6 +66,5 @@ var PHOTOS={
   "法善寺 山かづ":["yamakazu", "店家 IG @hozenji_yamakazu", "https://www.instagram.com/hozenji_yamakazu/"],
   "お菓子のワキモト 宇治":["wakimoto", "店家提供（Google 地圖）", "https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E8%8F%93%E5%AD%90%E3%81%AE%E3%83%AF%E3%82%AD%E3%83%A2%E3%83%88%20%E5%AE%87%E6%B2%BB"],
   "ReX HAIR INTERNATIONAL 心斎橋":["rex-hair", "店家提供（Google 地圖）", "https://www.google.com/maps/search/?api=1&query=ReX%20HAIR%20INTERNATIONAL%20%E5%BF%83%E6%96%8E%E6%A9%8B"],
-  "其他園區隨緣逛":["usj-amity", "Jeremy Thompson from United States of Am／CC BY 2.0（Wikimedia Commons）", "https://commons.wikimedia.org/wiki/File:Jaws_at_Universal_Studios_Japan_11.jpg"],
-  "JX835 起飛":["starlux", "Ulf Boie／CC BY-SA 4.0（Wikimedia Commons）", "https://commons.wikimedia.org/wiki/File:B-58211_A321neo_2026-02-18_KUL_Starlux_9N1A4310ps1.jpg"]
+  "其他園區隨緣逛":["usj-amity", "Jeremy Thompson from United States of Am／CC BY 2.0（Wikimedia Commons）", "https://commons.wikimedia.org/wiki/File:Jaws_at_Universal_Studios_Japan_11.jpg"]
 };
