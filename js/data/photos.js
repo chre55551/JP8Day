@@ -62,6 +62,7 @@ var PHOTOS={
   "麺に光を 別邸":["menhika", "店家 IG @ramen_menhika02", "https://www.instagram.com/ramen_menhika02/"],
   "すき家 曽根崎東店":["sukiya-wagyu", "官方網站（すき家新聞稿）", "https://www.sukiya.jp/news/Press_sukiya_20261215_shimohuriwagyu.pdf"],
   "祇園ダックライス":["gion-duck", "官方網站", "https://www.menroku.com/gionduckrice/"],
+  "マクドナルド 通天閣前店":["mc-gracoro", "官方網站（麥當勞菜單）", "https://www.mcdonalds.co.jp/menu/burger/"],
   "LiLo Coffee Roasters":["lilo", "店家提供（Google 地圖）", "https://www.google.com/maps/search/?api=1&query=LiLo%20Coffee%20Roasters"],
   "法善寺 山かづ":["yamakazu", "店家 IG @hozenji_yamakazu", "https://www.instagram.com/hozenji_yamakazu/"],
   "お菓子のワキモト 宇治":["wakimoto", "店家提供（Google 地圖）", "https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E8%8F%93%E5%AD%90%E3%81%AE%E3%83%AF%E3%82%AD%E3%83%A2%E3%83%88%20%E5%AE%87%E6%B2%BB"],
