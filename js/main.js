@@ -232,7 +232,7 @@
           (it.r&&!sw?'<span class="booked-stamp" role="img" aria-label="已預約 '+esc(it.r)+'"><b>已預約</b><i>'+esc(it.r)+'</i></span>':'')+
           '<div class="row1">'+(it.m?'<span class="must-badge">'+STAR+'必去</span>':'')+'<span class="kind">'+(it.x&&!sw?"待安排":KIND[it.k])+'</span>'+(it.u?'<span class="mine-badge">自己加的</span>':'')+(sw?'<span class="swap-badge">已替換</span>':'')+(it.cl&&!sw?'<span class="closed-badge">當天沒開</span>':it.w&&!sw?'<span class="warn">需確認</span>':'')+'</div>'+
           '<div class="ttl">'+esc(show.n)+'</div>'+
-          (it.cl&&!sw?'<p class="closed-note">'+esc(it.cl)+'</p>':'')+
+          (it.cl&&!sw?'<p class="closed-note">'+esc(it.cl)+(it.cls?' <a class="closed-src" href="'+esc(it.cls)+'" target="_blank" rel="noopener">資料來源 ↗</a>':'')+'</p>':'')+
           /* 有 b（一句話摘要）的卡片：先顯示摘要和小標籤，完整說明收進「細節」 */
           (show.b!=null?(show.b?'<p class="brief">'+esc(show.b)+'</p>':'')+(show.c?chips(show.c):''):(show.o?'<p class="note clamp">'+esc(show.o)+'</p>':''))+
           (show.h?'<p class="hours">營業：'+esc(show.h)+'</p>':'')+
@@ -459,6 +459,7 @@
       if(it.u)links.push(a(it.u,"介紹","lk"));
       if(it.u2)links.push(a(it.u2,"介紹 2","lk"));
       if(it.tb)links.push(a(tbUrl(it.q),"食べログ","lk"));
+      if(it.rv)links.push(a(it.rv,it.rvn||"訂位","lk lk-book"));  /* rv：訂位頁（或證明休假的訂位日曆） */
       links.push(a(mapUrl(it.q),"地圖","lk lk-map"));
       var at=schedOf(it);
       /* 一行說明＋小標籤（營業時間一定排第一個），完整說明收進「細節」 */
