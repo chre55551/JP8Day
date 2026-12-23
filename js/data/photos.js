@@ -66,5 +66,16 @@ var PHOTOS={
   "法善寺 山かづ":["yamakazu", "店家 IG @hozenji_yamakazu", "https://www.instagram.com/hozenji_yamakazu/"],
   "お菓子のワキモト 宇治":["wakimoto", "店家提供（Google 地圖）", "https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E8%8F%93%E5%AD%90%E3%81%AE%E3%83%AF%E3%82%AD%E3%83%A2%E3%83%88%20%E5%AE%87%E6%B2%BB"],
   "ReX HAIR INTERNATIONAL 心斎橋":["rex-hair", "店家提供（Google 地圖）", "https://www.google.com/maps/search/?api=1&query=ReX%20HAIR%20INTERNATIONAL%20%E5%BF%83%E6%96%8E%E6%A9%8B"],
-  "其他園區隨緣逛":["usj-amity", "Jeremy Thompson from United States of Am／CC BY 2.0（Wikimedia Commons）", "https://commons.wikimedia.org/wiki/File:Jaws_at_Universal_Studios_Japan_11.jpg"]
+  "其他園區隨緣逛":["usj-amity", "Jeremy Thompson from United States of Am／CC BY 2.0（Wikimedia Commons）", "https://commons.wikimedia.org/wiki/File:Jaws_at_Universal_Studios_Japan_11.jpg"],
+  /* 「日期|站名」專屬的手繪插圖：每天最後一站的便利商店夜景、機場 */
+  "12/29|最後一站：便利商店＋超市 → 回飯店":["night-1229.svg", "Claude 手繪插圖", ""],
+  "12/30|最後一站：便利商店＋超市 → 回飯店":["night-1230.svg", "Claude 手繪插圖", ""],
+  "12/31|最後一站：便利商店 → 回飯店":["night-1231.svg", "Claude 手繪插圖", ""],
+  "1/1|最後一站：便利商店＋超市 → 回飯店":["night-0101.svg", "Claude 手繪插圖", ""],
+  "1/2|最後一站：便利商店＋超市 → 回飯店":["night-0102.svg", "Claude 手繪插圖", ""],
+  "1/3|最後一站：便利商店＋超市 → 回飯店":["night-0103.svg", "Claude 手繪插圖", ""],
+  "1/4|最後一站：便利商店＋超市 → 回飯店":["night-0104.svg", "Claude 手繪插圖", ""],
+  "12/29|抵達神戶機場":["air-arrive.svg", "Claude 手繪插圖", ""],
+  "1/5|抵達神戶機場，辦理登機":["air-checkin.svg", "Claude 手繪插圖", ""],
+  "1/5|JX835 起飛":["air-takeoff.svg", "Claude 手繪插圖", ""]
 };

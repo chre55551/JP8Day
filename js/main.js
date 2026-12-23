@@ -226,10 +226,10 @@
         var show=sw?{n:sw.p.n,o:sw.p.d,q:sw.p.q,h:sw.p.h}:it;
         var go=show.q?'<a class="go-btn" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination='+encodeURIComponent(show.q)+'" target="_blank" rel="noopener">導航</a>':'';
         var altBtn=alt&&(alt.list.length||sw)?'<button type="button" class="alt-btn" aria-expanded="false" data-j="'+j+'">附近可換（'+alt.list.length+'）</button>':'';
-        /* 代表照片：PHOTOS 用導航搜尋字 q（沒有就用名稱）對照，換成備選時跟著換；交通、休息不放照片 */
-        var ph=it.k!=="move"&&it.k!=="rest"&&typeof PHOTOS!=="undefined"&&(PHOTOS[show.q]||PHOTOS[show.n]);
+        /* 代表照片：先找「日期|站名」專屬的（每天不同的插圖，交通站也可以有），再用導航搜尋字 q（沒有就用名稱）對照，換成備選時跟著換；交通、休息沒有專屬圖就不放 */
+        var ph=typeof PHOTOS!=="undefined"&&((!sw&&PHOTOS[day.d+"|"+it.n])||(it.k!=="move"&&it.k!=="rest"&&(PHOTOS[show.q]||PHOTOS[show.n])));
         h+='<li class="'+cls+(ph?' has-pic':'')+'" id="ev-'+j+'" style="--i:'+j+'"><span class="tpill'+(it.t?'':' empty')+'">'+esc(it.t)+'</span><div class="card">'+
-          (ph?'<img class="ev-pic" src="images/stops/'+esc(ph[0])+'.jpg" alt="" width="640" height="256" loading="lazy" decoding="async">':'')+
+          (ph?'<img class="ev-pic" src="images/stops/'+esc(/\./.test(ph[0])?ph[0]:ph[0]+'.jpg')+'" alt="" width="640" height="256" loading="lazy" decoding="async">':'')+
           /* 已預約：卡片右上角蓋郵戳 */
           (it.cl&&!sw?'<span class="closed-stamp" role="img" aria-label="當天沒開"><b>沒開</b><i>要替換</i></span>':'')+
           (it.r&&!sw?'<span class="booked-stamp" role="img" aria-label="已預約 '+esc(it.r)+'"><b>已預約</b><i>'+esc(it.r)+'</i></span>':'')+
