@@ -199,6 +199,16 @@ def buddy_suitcases(x):
     return buddies(x, 188) + suitcase(x - 46, 176)
 
 
+def dusk_life():
+    """12/31 傍晚：除夕到 Life 買宵夜和元旦早餐（一家大一點的 Life）。"""
+    sky_ = (f'<defs><linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B5A8E"/><stop offset=".6" stop-color="#E9A17A"/><stop offset="1" stop-color="#F6D27A"/></linearGradient></defs>'
+            f'<rect width="640" height="256" fill="url(#dusk)"/><circle cx="520" cy="60" r="18" fill="#FFF1B8" opacity=".9"/>')
+    bag = (f'<g><rect x="470" y="186" width="30" height="28" rx="3" fill="#FFFFFF" stroke="{INK}" stroke-width="2.5"/>'
+           f'<path d="M478 186 l-6 -30" stroke="#3AA845" stroke-width="5" stroke-linecap="round"/><path d="M486 186 l2 -22" stroke="#F3B67A" stroke-width="7" stroke-linecap="round"/>'
+           f'<path d="M492 186 l8 -18" stroke="#F6A5A5" stroke-width="6" stroke-linecap="round"/></g>')
+    return sky_ + ground() + store("life", 60, 300) + buddies(400, 188) + bag + label("除夕傍晚・買宵夜和元旦早餐")
+
+
 AIR = {
     "arrive": lambda: day_sky("a") + cloud(160, 60) + cloud(420, 40, .8) + sea_ground() + terminal("KOBE AIRPORT")
               + plane(170, 78, 8, .85) + buddy_suitcases(120) + label("12/29・抵達神戶！"),
@@ -214,6 +224,7 @@ if __name__ == "__main__":
     for k in DAYS:
         (OUT / f"night-{k}.svg").write_text(build(k), encoding="utf-8")
         print(OUT / f"night-{k}.svg")
+    (OUT / "life-1231.svg").write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 256" width="640" height="256" role="img">{dusk_life()}</svg>\n', encoding="utf-8")
     for k, f in AIR.items():
         (OUT / f"air-{k}.svg").write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 256" width="640" height="256" role="img">{f()}</svg>\n', encoding="utf-8")
         print(OUT / f"air-{k}.svg")
