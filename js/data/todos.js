@@ -6,7 +6,11 @@ var GIFTS=[
   {id:"grand-calbee",g:1,img:1,u:"https://www.calbee.co.jp/grandcalbee/",n:"Grand Calbee",d:"Calbee 的高級洋芋片品牌，厚切洋芋片，主要在阪急梅田本店才買得到",buy:"12/31 阪急梅田本店 B1，平常 10:00–20:00；行程已排 15:45"},
   {id:"baton-dor",g:1,img:1,u:"https://www.glico.com/jp/batondor/",n:"BATON d'OR（必買）",d:"固力果的高級 Pocky「金色權杖」，只在關西幾家百貨和博多阪急有店、沒有網購",buy:"12/31 阪急梅田本店 B1，平常 10:00–20:00；行程已排 16:00，跟 Sugar Butter Tree 一起買"},
   {id:"kaldi-choco-creams",g:1,img:1,u:"https://www.kaldi.co.jp/ec/pro/disp/1/5425001304103",n:"KALDI 比利時巧克力奶油球（香草）",d:"Belgian Chocolate Creams Vanilla：巧克力殼包香草奶油、外面裹糖粉，比利時製，100 g 約 645 日圓；去年賣到缺貨，今年冬天再販，可能買不到",buy:"12/31 LUCUA 1100（ルクア イーレ）2F 的 KALDI，逛 LUCUA 時順便買；另一間在茶屋町 NU茶屋町プラス 2F"},
-  {id:"3coins-dog-hood",u:"https://www.palcloset.jp/3coins/",n:"3COINS 狗狗頭套盲包",d:"3COINS 的隨機款（盲包）狗狗頭套；款式和有沒有貨要到店看",buy:"12/31 逛 LUCUA 時，3COINS（OOOPS! 寫 B1、+plus 寫 8F，看現場樓層指南）"}
+  {id:"3coins-dog-hood",u:"https://www.palcloset.jp/3coins/",n:"3COINS 狗狗頭套盲包",d:"3COINS 的隨機款（盲包）狗狗頭套；款式和有沒有貨要到店看",buy:"12/31 逛 LUCUA 時，3COINS（OOOPS! 寫 B1、+plus 寫 8F，看現場樓層指南）"},
+  {id:"matcha-yamamasa",u:"https://www.yamamasa-koyamaen.co.jp/",n:"山政小山園 抹茶：小倉山、さみどり、先陣の昔",d:"先陣の昔今年品質特別好，大推；三款都是山政小山園的薄茶等級",buy:"宇治小倉的山政小山園本社門市（宇治市小倉町久保 96，跟丸久小山園本店同一區）：平日 9:00–11:45、13:00–16:45，週六日休，只收現金、每款有限購，菜單不能拍照。1/4（週一）有沒有開還不知道，打 0774-24-1122 問。京都市區有兩家取扱店在 1/2 路線附近：喜月堂茶舗（祇園新門前，週一三六 10:00–12:00）、原田茶具商店（四條富小路，週四到六 10:00–17:00），過年有沒有開、有沒有這三款都要打電話問"},
+  {id:"matcha-yugen",u:"https://www.yugen-kyoto.com/",n:"YUGEN 宇治抹茶 #0",d:"便宜大碗，拿鐵用的日常抹茶粉",buy:"不在宇治：京都御所附近的 YUGEN 門市（京都市中京區亀屋町 146），11:00–18:00、週四休。去年過年 12/31–1/2 休、1/3 照常營業，今年還沒公告，1/2 在京都那天可能剛好休"},
+  {id:"matcha-shuhari",u:"https://shuharikyoto.co.jp/",n:"SHUHARI KYOTO 抹茶",d:"和束町單一產地、單一品種的抹茶",buy:"不在宇治，茶屋在京都西陣（上京區東西俵屋町 144）。官方公告今年營業到 12/21、明年 1/7 才開，旅行期間門市買不到"},
+  {id:"matcha-hoshino",u:"https://www.hoshitea.com/",n:"星野製茶園 抹茶：八女の華、池の白",d:"福岡八女的抹茶；八女の華是入門款、適合拿鐵，池の白是進階薄茶",buy:"門市在福岡八女（官方公告 12/31 營業、1/1 休、1/2 起照常），關西沒找到賣場；官方網購不寄飯店"}
 ];
 
 var TODOS=[
@@ -24,6 +28,7 @@ var TODOS=[
   {id:"gmaps",cat:"prep",t:"行程定案後補上每天的 Google Maps 路線"},
   {id:"life",cat:"check",due:"2026-12-15",t:"確認 Life 超市、阪急梅田 B1 的年末年始營業時間",when:"12 月中"},
   {id:"first-train",cat:"check",due:"2026-12-28",t:"查 1/2 JR 大阪 → 京都的首班車時刻",when:"出發前"},
+  {id:"yamamasa-call",cat:"check",due:"2026-12-28",t:"打給山政小山園問 1/4（週一）門市有沒有開、小倉山／さみどり／先陣の昔有沒有貨",when:"出發前；0774-24-1122，只收現金",href:"https://www.yamamasa-koyamaen.co.jp/",hl:"官方網站"},
   {id:"marukyu",cat:"check",due:"2026-12-15",t:"確認丸久小山園本店 1/4 有沒有營業（一早要去排）",when:"12 月中；沒開就改去西洞院店"},
   {id:"holiday-unknown",cat:"check",due:"2026-12-15",t:"查 HARBS 三宮店（12/29）、よーじや祇園本店（1/2）、Fujitate（1/2）、錦市場（1/2）、RIKI（12/29）、ごりちゃん中崎町本店（1/3）、治一郎、芋屋金次郎 GRAND FRONT 大阪店（12/31 幾點關）、桐麺梅田店（1/4）的年末年始營業",when:"12 月中；網路上還查不到"}
 ];
